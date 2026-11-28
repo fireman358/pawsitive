@@ -3,6 +3,8 @@
 Site vitrine statique de **Pawsitive Attitude by Amé** (Amélie Patte, personne physique, TVA **BE 0827.539.266**), déployé sur **Cloudflare Worker** (assets statiques servis depuis `public/`, pas Cloudflare Pages).
 
 > **État : maquette de présentation.** Le site est volontairement en `noindex` et sans domaine attaché (voir `MISE-EN-PRODUCTION.md`). La mise en ligne se fait quand Amélie valide le contenu et les photos.
+>
+> **Prévisualisation :** <https://pawsitive.fireman358.workers.dev> (Worker `pawsitive`, compte Cloudflare `edukisto`). Pour republier : `npm run deploy`.
 
 ## Stack
 

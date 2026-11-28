@@ -10,5 +10,8 @@
   },
   "devDependencies": {
     "wrangler": "^4.63.0"
+  },
+  "dependencies": {
+    "playwright-core": "1.56.0"
   }
 }
