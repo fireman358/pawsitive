@@ -1,0 +1,20 @@
+# URLs canoniques du site : sans extension.
+# Les variantes .html sont redirigées en 301 pour éviter le contenu dupliqué.
+
+/index.html            /               301
+/home                  /               301
+/toilettage.html       /toilettage     301
+/comportement.html     /comportement   301
+/tarifs.html           /tarifs         301
+/faq.html              /faq            301
+/contact.html          /contact        301
+/mentions-legales.html /mentions-legales 301
+
+# Anciennes adresses probables (liens partagés, cartes de visite)
+/prestations           /toilettage     301
+/approche              /comportement   301
+/prix                  /tarifs         301
+/rendez-vous           /contact        301
+/reservation           /contact        301
+/a-propos              /#amelie        301
+/galerie               /#galerie       301

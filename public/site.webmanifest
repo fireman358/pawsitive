@@ -1,0 +1,16 @@
+{
+  "name": "Pawsitive Attitude by Amé",
+  "short_name": "Pawsitive",
+  "description": "Toilettage comportemental pour chiens et chats à Écaussinnes.",
+  "lang": "fr-BE",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#F7F2E8",
+  "theme_color": "#1E3A32",
+  "icons": [
+    { "src": "/brand/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/brand/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/brand/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

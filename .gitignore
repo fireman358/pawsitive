@@ -1,0 +1,24 @@
+# Dépendances
+node_modules/
+.pnpm-store/
+
+# Outils de travail (génération des pages, captures, sources photos)
+_refs/
+_stock/
+_shots/
+_tools/node_modules/
+_tools/package.json
+_tools/pnpm-lock.yaml
+__pycache__/
+*.pyc
+
+# Système
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Secrets / local
+.env
+.env.*
+.dev.vars
+.wrangler/
