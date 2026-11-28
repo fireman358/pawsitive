@@ -1,89 +1,163 @@
 # -*- coding: utf-8 -*-
 from core import *
 
-ROWS = [
-    ("Toilettage complet — chien", "Bain, séchage, brossage, coupe, hygiène", "Selon race, taille et pelage"),
-    ("Toilettage d'entretien — chien", "Bain, séchage, brossage, hygiène, sans coupe", "Selon taille et pelage"),
-    ("Bain seul", "Bain, séchage, brossage rapide", "Selon taille et pelage"),
-    ("Coupe seule", "Coupe ciseaux ou tondeuse sur animal propre", "Selon race et travaux"),
-    ("Démêlage", "Retrait des nœuds et du sous-poil, facturé au temps passé", "Au temps passé"),
-    ("Hygiène", "Griffes, oreilles, contours des yeux", "Forfait court"),
-    ("Toilettage — chat", "Bain, séchage, brossage, nœuds si nécessaire", "Selon pelage et tempérament"),
-    ("Premier rendez-vous — chiot", "Découverte, manipulation, bain ou brossage", "Tarif découverte"),
+DOG_SMALL = [
+    ("Bain + brushing", "35 à 42 €"),
+    ("Bain + tonte / coupe + brushing", "40 à 45 €"),
+    ("Soins spécifiques", "9 à 15 €"),
+    ("Brossage / démêlage sans bain", "15 € / 15 min"),
+    ("Coupe des ongles sans toilettage", "7 €"),
+]
+DOG_MED = [
+    ("Bain + brushing", "45 à 55 €"),
+    ("Bain + tonte / coupe + brushing", "50 à 60 €"),
+    ("Trimming", "55 à 65 €"),
+    ("Soins spécifiques", "10 à 19 €"),
+]
+DOG_LARGE = [
+    ("Bain + brushing et/ou débourage", "55 € / heure"),
+    ("Bain + tonte / coupe + brushing", "65 € / heure"),
+    ("Brossage / démêlage sans bain", "45 € / heure"),
+    ("Soins spécifiques", "19 à 29 €"),
+    ("Coupe des ongles sans toilettage", "9 €"),
+]
+CHATS = [
+    ("Toilettage complet, sans démêlage", "45 à 55 €"),
+    ("Toilettage complet, avec démêlage", "55 à 75 €"),
+    ("Toilettage sans bain", "25 € / 30 min"),
+    ("Spécial Sphynx — gommage + bain", "28 €"),
+    ("Coupe des ongles sans toilettage", "7 €"),
+]
+NAC = [
+    ("Brossage et démêlage", "10 à 20 €"),
+    ("Coupe des ongles sans toilettage", "5 €"),
+    ("Bain", "25 à 30 €"),
+    ("Tonte", "30 à 35 €"),
+    ("Tonte + démêlage + bain", "35 à 45 €"),
+]
+OPTIONS = [
+    ("Soins spécifiques — démêlant, antiparasitaire, protocoles", "10 à 19 €"),
+    ("Brossage / démêlage sans bain", "45 € / heure"),
+    ("Coupe des ongles sans toilettage", "7 €"),
+    ("Prestation au-delà de 1 h 30", "+ 15 €"),
 ]
 
-table_rows = "".join(
-    "          <tr><td><strong>%s</strong></td><td class=\"muted\">%s</td><td>%s</td></tr>\n" % r
-    for r in ROWS
-)
+
+def price_table(rows, caption=""):
+    body = "".join(
+        "            <tr><td>%s</td><td class=\"price\">%s</td></tr>\n" % r for r in rows
+    )
+    cap = "          <caption>%s</caption>\n" % caption if caption else ""
+    return """        <table class="price-table">
+%s          <tbody>
+%s          </tbody>
+        </table>""" % (cap, body)
+
+
+def dog_card(pill, weight, rows):
+    return """
+        <div class="price-card reveal">
+          <p class="cat-pill">%s</p>
+          <p class="cat-weight">%s</p>
+%s
+        </div>""" % (pill, weight, price_table(rows))
+
 
 body = """
   <section class="page-hero">
     <div class="wrap">
 %(bc)s
       <p class="eyebrow">Tarifs</p>
-      <h1>Un tarif annoncé avant la séance</h1>
-      <p class="lead">Le prix d'un toilettage ne se devine pas à la race seule : il dépend de la taille, de l'état du pelage et du temps qu'il faudra réellement. Il est fixé avant de commencer, et il ne bouge plus.</p>
+      <h1>Des prix clairs, annoncés avant la séance</h1>
+      <p class="lead">Le tarif dépend du gabarit, du poil et de l'état de l'animal. Les fourchettes ci-dessous sont celles pratiquées au salon&nbsp;; le montant exact est confirmé avant de commencer.</p>
+      <div class="btn-row">
+        <a class="btn" href="/contact">Demander un tarif %(arrow)s</a>
+        <a class="btn btn-ghost" href="tel:+32499382168">0499 38 21 68</a>
+      </div>
     </div>
   </section>
 
-  <section class="section section-cream grain">
+  <section class="section section-cream grain" id="chiens">
     <div class="wrap">
       <div class="sec-head reveal">
-        <p class="eyebrow">Comment se fixe le tarif</p>
-        <h2>Trois choses, et rien d'autre</h2>
-        <p class="lead">Pas de grille rigide qui punit les gros chiens et les vieux poils : un devis, expliqué, avant la séance.</p>
+        <p class="eyebrow">Chiens</p>
+        <h2>Trois gabarits, trois grilles</h2>
+        <p class="lead">« Petit », « moyen » et « grand » se lisent au poids, mais aussi à la taille du poil et au temps de travail. Un chien très poilu peut relever du gabarit supérieur.</p>
       </div>
       <div class="grid-3">
-        <div class="panel reveal">
-          <h3>%(paw)s La taille</h3>
-          <p>Un chihuahua et un berger allemand ne demandent ni le même temps, ni la même quantité de produit, ni la même fatigue pour l'un comme pour l'autre.</p>
-        </div>
-        <div class="panel reveal" data-delay="1">
-          <h3>%(paw)s L'état du pelage</h3>
-          <p>Poil démêlé, sous-poil compacté, nœuds derrière les oreilles : le démêlage se facture au temps passé, jamais au forfait caché.</p>
-        </div>
-        <div class="panel reveal" data-delay="2">
-          <h3>%(paw)s Le tempérament</h3>
-          <p>Un animal qui a besoin de pauses demande plus de temps. Ce temps est compris dans le devis, pas facturé en supplément à la sortie.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section section-sand">
-    <div class="wrap">
-      <div class="sec-head reveal">
-        <p class="eyebrow">Les prestations</p>
-        <h2>Ce qui est proposé</h2>
-        <p class="lead">La colonne de droite indique la base de calcul. Le montant exact est donné par téléphone ou par e-mail, avant le rendez-vous.</p>
-      </div>
-      <div class="panel panel-table reveal">
-        <table class="price-table">
-          <caption>Tarifs TTC. Le devis précis est communiqué avant la séance.</caption>
-          <thead>
-            <tr><th scope="col">Prestation</th><th scope="col">Ce qui est compris</th><th scope="col">Base de calcul</th></tr>
-          </thead>
-          <tbody>
-%(rows)s          </tbody>
-        </table>
+%(dogs)s
       </div>
       <div class="callout reveal">
         %(info)s
         <div>
-          <p><strong>Pour obtenir un prix précis&nbsp;:</strong> envoyez la race (ou une photo), l'âge, le poids approximatif et l'état du pelage. Je réponds avec un montant, pas une fourchette floue. <a href="/contact">Me contacter</a>.</p>
+          <p><strong>Toute prestation au-delà de 1 h 30 : + 15 €.</strong> Cela concerne les gros poils, les sous-poils compacts et les animaux qui ont besoin de pauses — jamais une majoration « surprise » décidée à la sortie.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="section section-cream">
+  <section class="section section-sky" id="options">
+    <div class="wrap">
+      <div class="grid-2 u-start">
+        <div class="reveal">
+          <div class="sec-head">
+            <p class="eyebrow">Options &amp; suppléments</p>
+            <h2>Ce qui peut s'ajouter</h2>
+            <p class="lead">Des prestations courtes, à prendre seules ou en complément d'un toilettage.</p>
+          </div>
+          <div class="panel">
+%(options)s
+          </div>
+        </div>
+        <div class="reveal" data-delay="1">
+          <div class="panel panel-accent">
+            <h3>%(pin)s À domicile</h3>
+            <p>Possibilité de venir chercher votre loulou à domicile&nbsp;: <strong>forfait de 5 € jusqu'à 15 km</strong>.</p>
+            <p class="u-mb-0">Pratique pour les animaux qui stressent en voiture, ou pour les propriétaires moins mobiles.</p>
+          </div>
+          <div class="panel u-mt-panel">
+            <h3>%(clock)s Bon à savoir</h3>
+            <ul>
+              <li>Uniquement sur rendez-vous — pas de passage spontané.</li>
+              <li>Paiement sur place, à la fin de la séance.</li>
+              <li>Le devis est confirmé par téléphone ou par message avant le rendez-vous.</li>
+              <li>Pour un animal très emmêlé, le démêlage est estimé au temps passé, jamais au forfait caché.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-cream" id="chats">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="eyebrow">Chats &amp; petits compagnons</p>
+        <h2>Chats, lapins et cochons d'inde</h2>
+        <p class="lead">Mêmes principes, autres gabarits : on adapte la durée et les gestes à des animaux plus petits, souvent plus sensibles à la manipulation.</p>
+      </div>
+      <div class="grid-2 u-start">
+        <div class="price-card reveal">
+          <p class="cat-pill">Chats</p>
+          <p class="cat-weight">Toutes races, poils courts à longs</p>
+%(chats)s
+        </div>
+        <div class="price-card reveal" data-delay="1">
+          <p class="cat-pill">Lapin &amp; cochon d'inde</p>
+          <p class="cat-weight">Manipulation douce, pauses fréquentes</p>
+%(nac)s
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-sky">
     <div class="wrap">
       <div class="grid-2 u-start">
         <div class="reveal">
           <p class="eyebrow">Forfaits &amp; entretien</p>
           <h2>Revenir régulièrement</h2>
-          <p class="lead">Un entretien tous les six à huit semaines coûte moins cher qu'un rattrapage sur un pelage laissé plusieurs mois.</p>
+          <p class="lead">Un entretien tous les six à huit semaines coûte moins cher qu'un rattrapage sur un pelage laissé plusieurs mois — et c'est beaucoup moins de stress pour l'animal.</p>
         </div>
         <div class="reveal" data-delay="1">
           <div class="panel">
@@ -103,29 +177,39 @@ body = """
 %(cta)s
 """ % {
     "bc": breadcrumb([("Accueil", "/"), ("Tarifs", None)]),
-    "rows": table_rows,
-    "paw": ico("paw"),
+    "dogs": "\n".join([
+        dog_card("Petit chien", "moins de 10 kg", DOG_SMALL),
+        dog_card("Chien moyen", "de 10 à 20 kg", DOG_MED),
+        dog_card("Grand chien", "plus de 20 kg", DOG_LARGE),
+    ]),
+    "options": price_table(OPTIONS),
+    "chats": price_table(CHATS),
+    "nac": price_table(NAC),
     "info": ico("info"),
+    "pin": ico("pin"),
+    "clock": ico("clock"),
     "check": ico("check"),
-    "cta": cta_band(text="Le plus simple pour connaître le prix de votre animal : un message avec la race, l'âge et une photo. Je réponds avec un montant précis."),
+    "arrow": ico("arrow"),
+    "cta": cta_band(text="Un doute sur le tarif de votre animal&nbsp;? Envoyez une photo et son gabarit : je réponds avec un montant précis, pas une fourchette floue."),
 }
+
+rows_ld = []
+for name, price in DOG_LARGE:
+    rows_ld.append({"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Chien — " + name}, "priceCurrency": "EUR", "price": "55"})
+for name, price in CHATS:
+    rows_ld.append({"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Chat — " + name}, "priceCurrency": "EUR", "price": "25"})
+for name, price in NAC:
+    rows_ld.append({"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Lapin / cochon d'inde — " + name}, "priceCurrency": "EUR", "price": "5"})
 
 jsonld = ld(breadcrumb_ld([("Accueil", "/"), ("Tarifs", "/tarifs")])) + ld({
     "@context": "https://schema.org",
     "@type": "OfferCatalog",
-    "name": "Prestations de toilettage — Pawsitive Attitude by Amé",
+    "name": "Tarifs de toilettage — La Pawsitive Attitude by Amé",
     "url": SITE + "/tarifs",
-    "itemListElement": [
-        {"@type": "Offer",
-         "itemOffered": {"@type": "Service", "name": name, "description": detail},
-         "priceCurrency": "EUR",
-         "availability": "https://schema.org/InStock",
-         "url": SITE + "/tarifs"}
-        for name, detail, _ in ROWS
-    ],
+    "itemListElement": rows_ld,
 })
 
 page("tarifs.html",
-     title="Tarifs de toilettage — Pawsitive Attitude by Amé, Écaussinnes",
-     desc="Comment se fixe le prix d'un toilettage : taille, état du pelage, temps nécessaire. Devis annoncé avant la séance, sans supplément surprise. Écaussinnes.",
+     title="Tarifs de toilettage — La Pawsitive Attitude by Amé, Écaussinnes",
+     desc="Tarifs de toilettage chien (petit, moyen, grand), chat, lapin et cochon d'inde : de 5 à 75 € selon la prestation et le gabarit. Sur rendez-vous à Écaussinnes.",
      body=body, canonical="/tarifs", jsonld=jsonld, active="tarifs")

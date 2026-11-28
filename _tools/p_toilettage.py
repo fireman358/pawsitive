@@ -8,7 +8,7 @@ SERVICE = """
           <h2>{title}</h2>
           <p class="lead">{lead}</p>
           <ul class="card-list u-mt-sm">{items}</ul>
-          <p class="u-mt-sm"><a class="link-arrow" href="/tarifs">Comment se fixe le tarif {arrow}</a></p>
+          <p class="u-mt-sm"><a class="link-arrow" href="/tarifs{anchor_link}">Voir les tarifs {arrow}</a></p>
         </div>
         <div class="photo-frame {ratio} reveal" data-delay="1">
           <picture>
@@ -19,38 +19,34 @@ SERVICE = """
       </div>"""
 
 SERVICES = [
-    dict(anchor="chiens", eyebrow="Prestation 01", title="Chiens", slug="hero-chien", w=1000, h=1250,
+    dict(anchor="chiens", anchor_link="#chiens", eyebrow="Prestation 01", title="Chiens", slug="hero-chien", w=1000, h=1250,
          ratio="ratio-4-5",
          lead="Du bain de propreté au toilettage complet, selon la race, le poil et le caractère. On fait ce qui est utile, pas ce qui est prévu sur la fiche.",
          alt="Petit chien aux longs poils, détendu, en gros plan",
-         items=["Bain &amp; séchage (séchoir réglable, jamais brûlant)",
+         items=["Bain &amp; brushing (séchoir réglable, jamais brûlant)",
+                "Tonte, coupe ou trimming selon le poil",
                 "Brossage, démêlage et dépoilage du sous-poil",
-                "Coupe aux ciseaux ou à la tondeuse, selon le poil",
                 "Hygiène : griffes, oreilles, contours des yeux",
                 "Zones sensibles traitées en dernier, quand la confiance est là"]),
-    dict(anchor="chats", eyebrow="Prestation 02", title="Chats", slug="chat", w=1000, h=1250,
+    dict(anchor="chats", anchor_link="#chats", eyebrow="Prestation 02", title="Chats", slug="chat", w=1000, h=1250,
          ratio="ratio-4-5",
          lead="Un chat ne se laisse pas porter : il se laisse convaincre. Bain court, brossage doux et beaucoup de patience, sans jamais le coincer.",
          alt="Chat gris allongé sur un fond clair",
-         items=["Bain &amp; séchage doux, en plusieurs temps si besoin",
-                "Brossage, retrait des nœuds et des bourres",
-                "Chats âgés ou fragiles : positions adaptées, séance courte",
+         items=["Toilettage complet, avec ou sans démêlage",
+                "Toilettage sans bain, pour les chats qui le supportent mal",
+                "Spécial Sphynx : gommage puis bain",
                 "Contours des yeux et des oreilles si nécessaire",
                 "Aucune contention forcée : si ça bloque, on arrête"]),
-    dict(anchor="chiots", eyebrow="Prestation 03", title="Premiers pas", slug="chiot", w=1200, h=900,
-         ratio="ratio-4-3",
-         lead="La première visite n'a pas besoin d'être parfaite. Elle doit juste être assez agréable pour que la deuxième soit plus facile.",
-         alt="Chiot tenu délicatement entre deux mains",
-         items=["Découverte du salon sans outil, à son rythme",
-                "Manipulation douce : pattes, oreilles, museau, queue",
-                "Bain d'apprentissage, ou simplement un brossage",
-                "Conseils d'entretien à la maison entre deux séances",
-                "Objectif&nbsp;: un souvenir positif, pas un résultat"]),
+    dict(anchor="compagnons", anchor_link="#compagnons", eyebrow="Prestation 03", title="Petits compagnons", slug="bichon", w=1000, h=1000,
+         ratio="ratio-1-1",
+         lead="Lapins et cochons d'inde aussi : leur pelage s'emmêle, leurs griffes poussent, et ils n'aiment pas être retournés. On fait court et doux.",
+         alt="Petit chien blanc au pelage duveteux, fraîchement toiletté",
+         items=["Brossage et démêlage",
+                "Bain, en plusieurs temps si besoin",
+                "Tonte du ventre et des zones souillées",
+                "Coupe des ongles",
+                "Manipulation très douce, pauses fréquentes"]),
 ]
-
-def lis(items):
-    return "".join('<li>%s<span>%s</span></li>' % (ico("check"), i) for i in items)
-
 
 body = """
   <section class="page-hero">
@@ -61,7 +57,7 @@ body = """
       <p class="lead">Chaque prestation commence par une question simple : qu'est-ce que cet animal est capable d'accepter aujourd'hui&nbsp;? Le reste s'organise autour.</p>
       <div class="btn-row">
         <a class="btn" href="/contact">Prendre rendez-vous %(arrow)s</a>
-        <a class="btn btn-ghost" href="/tarifs">Comment se fixe le tarif</a>
+        <a class="btn btn-ghost" href="/tarifs">Voir tous les tarifs</a>
       </div>
     </div>
   </section>
@@ -69,32 +65,35 @@ body = """
   <section class="section section-cream grain">
     <div class="wrap">
 %(services)s
-      <div class="panel reveal">
-        <h3>%(sparkle)s Compris dans chaque rendez-vous</h3>
+
+      <div class="panel reveal" id="chiots">
+        <h3>%(paw)s Premiers pas — le premier rendez-vous d'un chiot</h3>
+        <p>La première visite n'a pas besoin d'être parfaite. Elle doit juste être assez agréable pour que la deuxième soit plus facile. On prend le temps qu'il faut, sans objectif de résultat.</p>
         <div class="grid-2 u-cols">
-          <ul>
-            <li>Un bilan avant de commencer, avec vos observations</li>
-            <li>Une table réglable et un espace calme, sans autre animal</li>
+          <ul class="card-list">
+            <li>%(check)s<span>Découverte du salon sans outil, à son rythme</span></li>
+            <li>%(check)s<span>Manipulation douce : pattes, oreilles, museau, queue</span></li>
           </ul>
-          <ul>
-            <li>Des produits adaptés au type de poil et à la peau</li>
-            <li>Ce qui a été fait, ce qui reste à faire, et des conseils entre deux séances</li>
+          <ul class="card-list">
+            <li>%(check)s<span>Bain d'apprentissage, ou simplement un brossage</span></li>
+            <li>%(check)s<span>Conseils d'entretien à la maison entre deux séances</span></li>
           </ul>
         </div>
       </div>
+
       <div class="callout reveal">
         %(info)s
         <div>
-          <p><strong>Pas de tarif surprise.</strong> Le prix est annoncé avant la séance, en fonction de la taille, de l'état du pelage et du temps nécessaire. Il ne change pas après coup.</p>
-          <p><a class="link-arrow" href="/tarifs">Voir comment se fixe le tarif %(arrow)s</a></p>
+          <p><strong>Pas de tarif surprise.</strong> Le prix est annoncé avant la séance, en fonction du gabarit, du poil et du temps nécessaire. Il ne change pas après coup.</p>
+          <p><a class="link-arrow" href="/tarifs">Voir la grille des tarifs %(arrow)s</a></p>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="section section-sand">
+  <section class="section section-sky">
     <div class="wrap">
-      <div class="grid-2">
+      <div class="grid-2 u-start">
         <div class="reveal">
           <p class="eyebrow">Entre deux séances</p>
           <h2>Ce qui change tout à la maison</h2>
@@ -122,8 +121,11 @@ body = """
 %(cta)s
 """ % {
     "bc": breadcrumb([("Accueil", "/"), ("Prestations", None)]),
-    "services": "".join(SERVICE.format(arrow=ico("arrow"), items=lis(s["items"]), **{k: v for k, v in s.items() if k != "items"}) for s in SERVICES),
-    "sparkle": ico("sparkle"),
+    "services": "\n".join(SERVICE.format(arrow=ico("arrow"), items="".join(
+        '<li>%s<span>%s</span></li>' % (ico("check"), i) for i in s["items"]
+    ), **{k: v for k, v in s.items() if k != "items"}) for s in SERVICES),
+    "paw": ico("paw"),
+    "check": ico("check"),
     "info": ico("info"),
     "arrow": ico("arrow"),
     "cta": cta_band(),
@@ -144,6 +146,6 @@ jsonld = ld(breadcrumb_ld([("Accueil", "/"), ("Prestations", "/toilettage")])) +
 })
 
 page("toilettage.html",
-     title="Prestations de toilettage chien et chat — Pawsitive Attitude, Écaussinnes",
-     desc="Bain, séchage, coupe, démêlage, hygiène et premiers pas du chiot : les prestations de toilettage comportemental pour chiens et chats à Écaussinnes.",
+     title="Prestations de toilettage chien, chat et NAC — La Pawsitive Attitude, Écaussinnes",
+     desc="Bain, brushing, tonte, démêlage, hygiène, premiers pas du chiot et toilettage des lapins et cochons d'inde à Écaussinnes-d'Enghien. Sur rendez-vous.",
      body=body, canonical="/toilettage", jsonld=jsonld, active="toilettage")

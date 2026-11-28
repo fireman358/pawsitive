@@ -22,43 +22,43 @@ CARDS = [
     dict(slug="salon", w=1200, h=900, href="/toilettage#chiens", delay=0, tag="Toutes races",
          alt="Toiletteuse au travail sur un petit chien dans un salon lumineux",
          title="Chiens",
-         text="Bain, séchage, coupe et démêlage adaptés à la morphologie de votre chien, à son pelage et à son caractère.",
-         items=["Bain &amp; séchage doux", "Coupe ciseaux ou tondeuse", "Démêlage &amp; sous-poil", "Griffes, oreilles, yeux"]),
+         text="Bain, brushing, coupe et démêlage, adaptés à la taille et au poil de votre chien. Du petit chien au grand, avec des tarifs par gabarit.",
+         items=["Bain + brushing", "Tonte, coupe ou trimming", "Brossage &amp; démêlage", "Griffes, oreilles, contours des yeux"]),
     dict(slug="chat", w=1000, h=1250, href="/toilettage#chats", delay=1, tag="En douceur",
          alt="Chat gris allongé, détendu, sur un fond clair",
          title="Chats",
          text="Un chat ne se laisse pas faire ? C'est souvent une question de méthode, rarement de caractère.",
-         items=["Bain &amp; séchage", "Brossage &amp; nœuds", "Chats âgés ou fragiles", "Zones sensibles"]),
-    dict(slug="chiot", w=1200, h=900, href="/toilettage#chiots", delay=2, tag="Chiots",
-         alt="Chiot tenu délicatement dans deux mains",
-         title="Premiers pas",
-         text="La première visite conditionne toutes les autres. On la prend le temps qu'il faut, sans objectif de résultat.",
-         items=["Découverte du salon", "Manipulation &amp; brossage", "Bain d'apprentissage", "Conseils aux propriétaires"]),
+         items=["Toilettage complet", "Avec ou sans démêlage", "Spécial Sphynx", "Coupe des ongles"]),
+    dict(slug="bichon", w=1000, h=1000, href="/toilettage#compagnons", delay=2, tag="NAC",
+         alt="Bichon frisé blanc en gros plan",
+         title="Petits compagnons",
+         text="Lapins et cochons d'inde aussi : brossage, démêlage, bain, tonte et coupe des ongles, avec les mêmes précautions.",
+         items=["Brossage &amp; démêlage", "Bain", "Tonte", "Coupe des ongles"]),
 ]
 
 GALLERY = [
-    ("apres", 1100, 1375, "g-a", "Un cavalier king charles qui court dans l'herbe", "Après la séance, la queue qui remue"),
-    ("salon", 1200, 900, "g-b", "Toiletteuse travaillant dans un salon de toilettage", "Le salon, côté table"),
+    ("stand", 1200, 900, "g-a", "Stand de présentation Pawsitive Attitude avec table, affiches et roll-up", "Le stand, hors du salon"),
+    ("salon", 1200, 900, "g-b", "Toiletteuse travaillant dans un salon de toilettage", "Au salon, côté table"),
     ("bain", 1000, 1250, "g-c", "Chien dans une baignoire de toilettage", "Le bain, sans précipitation"),
-    ("bichon", 1000, 1000, "g-d", "Bichon frisé blanc en gros plan", "Un bichon fraîchement séché"),
-    ("chat", 1000, 1250, "g-e", "Chat gris", "Les chats aussi ont droit au calme"),
+    ("chat", 1000, 1250, "g-d", "Chat gris", "Les chats aussi ont droit au calme"),
+    ("apres", 1100, 1375, "g-e", "Un cavalier king charles qui court dans l'herbe", "Après la séance"),
 ]
 
 body = """
   <section class="hero">
     <div class="wrap hero-inner">
       <div class="hero-copy">
-        <p class="hero-baseline">%(paw)s Toilettage comportemental · Écaussinnes</p>
+        <p class="hero-baseline">%(paw)s Toilettage bien-être · Écaussinnes-d'Enghien</p>
         <h1>Le toilettage, <em>du côté de l'animal.</em></h1>
-        <p class="hero-lead">Bain, coupe, démêlage, soins : ici, tout se fait dans le calme et à son rythme. Un seul animal à la fois, pour prendre le temps qu'il faut — et pour que la séance reste un bon souvenir.</p>
+        <p class="hero-lead">Respect, écoute, bien-être : ici, tout se fait dans le calme et à son rythme. Un seul animal à la fois, pour prendre le temps qu'il faut — et pour que la séance reste un bon souvenir.</p>
         <div class="btn-row">
           <a class="btn" href="/contact">Prendre rendez-vous %(arrow)s</a>
           <a class="btn btn-ghost" href="/comportement">Comprendre l'approche</a>
         </div>
         <div class="hero-facts">
-          <span>%(pin)s Rue des Digues, Écaussinnes</span>
-          <span>%(clock)s Uniquement sur rendez-vous</span>
-          <span>%(heart)s Chiens &amp; chats</span>
+          <span>%(pin)s Rue des Digues 3, Écaussinnes-d'Enghien</span>
+          <span>%(clock)s Uniquement sur RDV</span>
+          <span>%(heart)s Chiens, chats &amp; petits compagnons</span>
         </div>
       </div>
       <div class="hero-figure">
@@ -85,24 +85,34 @@ body = """
       <div class="pillars-grid">
         <article class="pillar reveal">
           %(leaf)s
-          <h3>Un cadre calme</h3>
-          <p>Pas de box, pas de file d'attente : un espace dédié, au calme, où l'animal peut souffler.</p>
+          <h3>Respect</h3>
+          <p>Un espace dédié, sans box ni file d'attente. L'animal peut souffler, explorer, décider.</p>
         </article>
         <article class="pillar reveal" data-delay="1">
           %(hand)s
-          <h3>À son rythme</h3>
-          <p>Pauses, caresses et récompenses : on avance quand il est prêt, jamais avant.</p>
+          <h3>Écoute</h3>
+          <p>Posture, respiration, regard : on lit les signaux avant qu'ils ne deviennent un problème.</p>
         </article>
         <article class="pillar reveal" data-delay="2">
           %(sparkle)s
-          <h3>Formation comportementale</h3>
-          <p>Des techniques de toilettage comportemental pour lire les signaux et respecter les limites.</p>
+          <h3>Bien-être</h3>
+          <p>Le bien-être passe avant la beauté — parce que la santé du pelage et de la peau en dépend.</p>
         </article>
         <article class="pillar reveal" data-delay="3">
           %(heart)s
-          <h3>Une expérience positive</h3>
-          <p>Il associe le toilettage à un moment de détente, pas à une contrainte à subir.</p>
+          <h3>En collaboration</h3>
+          <p>Chaque geste est proposé et récompensé. Le toilettage se fait avec l'animal, pas contre lui.</p>
         </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-sky" id="priorite">
+    <div class="wrap wrap-narrow">
+      <div class="prio reveal">
+        <p class="prio-title hand">Ma priorité&nbsp;?</p>
+        <p class="prio-text">Le bien-être de votre compagnon. Chaque animal est unique : je prends le temps d'écouter, de respecter son rythme et de créer une expérience positive et apaisante.</p>
+        <p class="prio-sign">Amélie</p>
       </div>
     </div>
   </section>
@@ -127,8 +137,8 @@ body = """
             <li class="step">
               <span class="step-num">02</span>
               <div>
-                <h3>On propose</h3>
-                <p>Chaque geste est annoncé et récompensé. Si quelque chose bloque, on s'arrête et on y revient plus tard.</p>
+                <h3>On récompense</h3>
+                <p>Chaque geste accepté est récompensé. Le renforcement positif, c'est ce qui transforme une contrainte en moment agréable.</p>
               </div>
             </li>
             <li class="step">
@@ -157,17 +167,33 @@ body = """
     </div>
   </section>
 
-  <section class="section section-sand" id="prestations">
+  <section class="section section-sky" id="prestations">
     <div class="wrap">
       <div class="sec-head reveal">
         <p class="eyebrow">Les prestations</p>
-        <h2>Chiens, chats, premières fois</h2>
-        <p class="lead">Trois façons d'entrer au salon — et la même exigence pour chacune : que l'animal en sorte détendu.</p>
+        <h2>Chiens, chats, petits compagnons</h2>
+        <p class="lead">Trois familles d'animaux, la même exigence : que chacun en sorte détendu. Et une attention particulière pour la première visite.</p>
       </div>
       <div class="cards">
 %(cards)s
       </div>
-      <p class="reveal u-mt-lg"><a class="link-arrow" href="/tarifs">Voir comment se fixe le tarif %(arrow)s</a></p>
+
+      <div class="first-visit reveal">
+        <div class="first-visit-media">
+          <picture>
+            <source srcset="/img/chiot.webp" type="image/webp">
+            <img src="/img/chiot.jpg" alt="Chiot tenu délicatement dans deux mains" width="1200" height="900" loading="lazy" decoding="async">
+          </picture>
+        </div>
+        <div class="first-visit-body">
+          <p class="eyebrow">Premiers pas</p>
+          <h3>Le premier rendez-vous d'un chiot</h3>
+          <p>La première visite conditionne toutes les autres. On la prend le temps qu'il faut, sans objectif de résultat : découverte du salon, manipulation douce, bain ou simple brossage. L'objectif, c'est un bon souvenir.</p>
+          <a class="link-arrow" href="/toilettage#chiots">Ce qui est prévu pour un chiot %(arrow)s</a>
+        </div>
+      </div>
+
+      <p class="reveal u-mt-lg"><a class="link-arrow" href="/tarifs">Voir tous les tarifs %(arrow)s</a></p>
     </div>
   </section>
 
@@ -176,34 +202,34 @@ body = """
       <figure class="about-figure reveal">
         <div class="about-photo">
           <picture>
-            <source srcset="/img/mains-chat.webp" type="image/webp">
-            <img src="/img/mains-chat.jpg" alt="Une main caresse doucement la tête d'un chat tricolore" width="1000" height="1250" loading="lazy" decoding="async">
+            <source srcset="/img/amelie.webp" type="image/webp">
+            <img src="/img/amelie.jpg" alt="Amélie Patte tenant son certificat de compétences aux premiers secours canin et félin" width="1000" height="1250" loading="lazy" decoding="async">
           </picture>
         </div>
-        %(paw_seal)s
-        <figcaption class="sr-only">Photo d'illustration</figcaption>
+        <span class="about-seal" aria-hidden="true">%(paw)s</span>
+        <figcaption>Amélie Patte, toiletteuse comportementale</figcaption>
       </figure>
       <div class="about-body reveal" data-delay="1">
         <p class="eyebrow">La toiletteuse</p>
         <h2>Amélie Patte</h2>
         <p class="hand hand-quote">« Nos amis à quatre pattes, une vraie histoire d'amour depuis toujours. »</p>
         <p>J'ai choisi le toilettage comportemental parce que j'ai vu trop d'animaux ressortir d'une séance la queue basse — et trop de propriétaires s'excuser d'avoir un chien « difficile ».</p>
-        <p>Ici, on ne force pas : on accompagne. Le bien-être de votre animal passe avant le résultat parfait sur la photo. Et parce que chaque animal est unique, je limite volontairement le nombre de rendez-vous : pour avoir le temps, à chaque fois.</p>
+        <p>Formée à l'école <strong>Feel Dog</strong>, je travaille en renforcement positif : le bien-être et le respect de l'animal passent avant la beauté, parce que la santé peut être affectée à long terme. Et parce que chaque animal est unique, je limite volontairement le nombre de rendez-vous : pour avoir le temps, à chaque fois.</p>
         <p class="signature">Amélie</p>
-        <div class="about-meta">
-          <span>%(sparkle)s Toilettage comportemental</span>
-          <span>%(heart)s Chiens &amp; chats</span>
-          <span>%(pin)s Écaussinnes</span>
-        </div>
+        <ul class="credentials">
+          <li>%(check)s <span><strong>Toilettage comportemental</strong><br>Formation école Feel Dog</span></li>
+          <li>%(check)s <span><strong>Premiers secours canin &amp; félin</strong><br>Certificat Humanimal — 14 h</span></li>
+          <li>%(check)s <span><strong>Chiens, chats &amp; NAC</strong><br>Écaussinnes-d'Enghien</span></li>
+        </ul>
       </div>
     </div>
   </section>
 
-  <section class="section section-sand" id="galerie">
+  <section class="section section-sky" id="galerie">
     <div class="wrap">
       <div class="sec-head reveal">
-        <p class="eyebrow">Le salon en images</p>
-        <h2>Un aperçu</h2>
+        <p class="eyebrow">En images</p>
+        <h2>Le salon, le stand, les animaux</h2>
         <p class="lead">Des gestes lents, un espace calme, et des animaux qui repartent détendus.</p>
       </div>
       <div class="gallery">
@@ -229,24 +255,24 @@ body = """
             <div class="faq-answer"><p>C'est même souvent pour eux qu'on travaille ainsi. On adapte la séance : durée plus courte, gestes fractionnés, pauses. Et si l'animal est trop en stress ce jour-là, on ne fait pas tout — on revient.</p></div>
           </details>
           <details class="faq-item">
-            <summary>Combien de temps dure une séance&nbsp;?</summary>
-            <div class="faq-answer"><p>Cela dépend de la taille, du pelage et du tempérament. Un premier rendez-vous dure plus longtemps qu'un entretien : le temps de la découverte fait partie du travail.</p></div>
+            <summary>Combien coûte un toilettage&nbsp;?</summary>
+            <div class="faq-answer"><p>Pour un chien : de 35 à 45 € (bain + brushing) selon le gabarit, et de 40 à 65 € avec tonte ou coupe. Les chats vont de 25 à 75 €. Tout est sur la page <a href="/tarifs">Tarifs</a>, avec les options et les suppléments.</p></div>
           </details>
           <details class="faq-item">
-            <summary>Pourquoi si peu de places&nbsp;?</summary>
-            <div class="faq-answer"><p>Parce qu'un animal à la fois, sans chevauchement, prend du temps. C'est la condition pour rester calme et attentif du début à la fin.</p></div>
+            <summary>Prenez-vous les lapins et les cochons d'inde&nbsp;?</summary>
+            <div class="faq-answer"><p>Oui : brossage, démêlage, bain, tonte et coupe des ongles, de 5 à 45 € selon la prestation. Ces animaux sont manipulés très doucement, avec des pauses fréquentes.</p></div>
           </details>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="section section-pine section-contact grain" id="contact">
+  <section class="section section-teal section-contact grain" id="contact">
     <div class="wrap">
       <div class="sec-head reveal">
         <p class="eyebrow">Contact</p>
         <h2>Prendre rendez-vous</h2>
-        <p class="lead">Les places sont volontairement limitées : un animal à la fois, le temps qu'il faut. Un message ou un appel suffit pour réserver la vôtre.</p>
+        <p class="lead">Uniquement sur rendez-vous : un animal à la fois, le temps qu'il faut. Un message ou un appel suffit pour réserver votre place.</p>
       </div>
       <div class="contact-grid">
         <div class="contact-card reveal">
@@ -261,14 +287,14 @@ body = """
         </div>
         <div class="contact-card reveal" data-delay="2">
           <p class="label">%(pin)s Adresse</p>
-          <p class="big u-address">Rue des Digues 3<br>7190 Écaussinnes</p>
+          <p class="big u-address">Rue des Digues 3<br>7190 Écaussinnes-d'Enghien</p>
           <a href="https://www.google.com/maps/search/?api=1&amp;query=Rue+des+Digues+3,+7190+Ecaussinnes,+Belgique" target="_blank" rel="noopener">Itinéraire Google Maps<span class="sr-only"> (nouvel onglet)</span></a>
-          <small>Écaussinnes-d'Enghien · Hainaut</small>
+          <small>Hainaut · à quelques minutes de Seneffe et Nivelles</small>
         </div>
       </div>
-      <p class="contact-note reveal">%(info)s<span><strong>Uniquement sur rendez-vous.</strong> Les disponibilités sont limitées, surtout en période de vacances : écrivez-moi, je vous propose un créneau et je confirme chaque rendez-vous personnellement.</span></p>
+      <p class="contact-note reveal">%(info)s<span><strong>Sur RDV uniquement.</strong> Les disponibilités sont limitées, surtout en période de vacances : écrivez-moi, je vous propose un créneau et je confirme chaque rendez-vous personnellement.</span></p>
       <div class="btn-row">
-        <a class="btn btn-light" href="tel:+32499382168">Appeler maintenant %(phone)s</a>
+        <a class="btn btn-light" href="tel:+32499382168">%(phone)s Appeler maintenant</a>
         <a class="btn btn-ghost" href="%(mail_link)s">Envoyer un e-mail</a>
       </div>
     </div>
@@ -282,12 +308,12 @@ body = """
     "leaf": ico("leaf"),
     "hand": ico("hand"),
     "sparkle": ico("sparkle"),
+    "check": ico("check"),
     "chevron": ico("chevron"),
     "phone": ico("phone"),
     "mail": ico("mail"),
     "info": ico("info"),
     "mail_link": "mailto:patte.amelie@gmail.com?subject=Demande%20de%20rendez-vous",
-    "paw_seal": '<span class="about-seal" aria-hidden="true">%s</span>' % ico("paw"),
     "cards": "".join(CARD.format(arrow=ico("arrow"), **c) for c in CARDS),
     "gallery": "".join(
         '<figure class="%s reveal"><picture><source srcset="/img/%s.webp" type="image/webp">'
@@ -301,14 +327,14 @@ index_ld = ld({
     "@context": "https://schema.org",
     "@type": "HealthAndBeautyBusiness",
     "@id": SITE + "/#salon",
-    "name": "Pawsitive Attitude by Amé",
-    "alternateName": "Pawsitive Attitude",
-    "description": "Toilettage comportemental pour chiens et chats à Écaussinnes : bain, coupe, démêlage et soins dans le calme, un animal à la fois.",
+    "name": "La Pawsitive Attitude by Amé",
+    "alternateName": ["Pawsitive Attitude", "La Pawsitive Attitude"],
+    "description": "Toilettage bien-être et comportemental pour chiens, chats, lapins et cochons d'inde à Écaussinnes-d'Enghien : bain, brushing, coupe, démêlage et soins dans le calme, un animal à la fois.",
     "url": SITE + "/",
-    "image": [SITE + "/img/og-image.jpg", SITE + "/img/hero-chien.jpg"],
+    "image": [SITE + "/img/og-image.jpg", SITE + "/img/amelie.jpg"],
     "logo": SITE + "/brand/icon-512.png",
-    "slogan": "Le toilettage, du côté de l'animal.",
-    "priceRange": "€€",
+    "slogan": "Douceur, patience et confiance avant tout.",
+    "priceRange": "35 € – 75 €",
     "currenciesAccepted": "EUR",
     "founder": {"@type": "Person", "name": "Amélie Patte"},
     "telephone": "+32499382168",
@@ -317,29 +343,32 @@ index_ld = ld({
         "@type": "PostalAddress",
         "streetAddress": "Rue des Digues 3",
         "postalCode": "7190",
-        "addressLocality": "Écaussinnes",
+        "addressLocality": "Écaussinnes-d'Enghien",
         "addressRegion": "Hainaut",
         "addressCountry": "BE",
     },
-    "areaServed": ["Écaussinnes", "Écaussinnes-d'Enghien", "Seneffe", "Nivelles", "Hainaut"],
+    "areaServed": ["Écaussinnes", "Écaussinnes-d'Enghien", "Seneffe", "Nivelles", "Soignies", "Hainaut"],
     "hasMap": "https://www.google.com/maps/search/?api=1&query=Rue+des+Digues+3,+7190+Ecaussinnes,+Belgique",
-    "knowsAbout": ["toilettage comportemental", "toilettage canin", "toilettage félin"],
+    "knowsAbout": ["toilettage comportemental", "toilettage canin", "toilettage félin", "premiers secours canin et félin"],
     "vatID": "BE0827539266",
     "makesOffer": [
-        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Toilettage chien"}},
-        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Toilettage chat"}},
-        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Premier toilettage du chiot"}},
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Toilettage chien"},
+         "priceCurrency": "EUR", "price": "35", "priceSpecification": {"@type": "PriceSpecification", "minPrice": "35", "maxPrice": "65", "priceCurrency": "EUR"}},
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Toilettage chat"},
+         "priceCurrency": "EUR", "priceSpecification": {"@type": "PriceSpecification", "minPrice": "25", "maxPrice": "75", "priceCurrency": "EUR"}},
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Toilettage lapin et cochon d'inde"},
+         "priceCurrency": "EUR", "priceSpecification": {"@type": "PriceSpecification", "minPrice": "5", "maxPrice": "45", "priceCurrency": "EUR"}},
     ],
 }) + ld({
     "@context": "https://schema.org",
     "@type": "WebSite",
-    "name": "Pawsitive Attitude by Amé",
+    "name": "La Pawsitive Attitude by Amé",
     "url": SITE + "/",
     "inLanguage": "fr-BE",
     "publisher": {"@id": SITE + "/#salon"},
 })
 
 page("index.html",
-     title="Pawsitive Attitude by Amé — toilettage comportemental à Écaussinnes",
-     desc="Toilettage comportemental pour chiens et chats à Écaussinnes : bain, coupe, démêlage et soins dans le calme, un animal à la fois. Sur rendez-vous — 0499 38 21 68.",
+     title="La Pawsitive Attitude by Amé — toilettage comportemental à Écaussinnes",
+     desc="Toilettage bien-être et comportemental pour chiens, chats, lapins et cochons d'inde à Écaussinnes-d'Enghien. Un animal à la fois, sur rendez-vous — 0499 38 21 68.",
      body=body, canonical="/", jsonld=index_ld, active=None)

@@ -20,17 +20,17 @@ Site vitrine statique de **Pawsitive Attitude by Amé** (Amélie Patte, personne
 public/
   index.html              accueil (héros, piliers, approche, prestations, toiletteuse, galerie, FAQ, contact)
   comportement.html       l'approche comportementale (méthode, déroulé, signaux, limites)
-  toilettage.html         les prestations (chiens, chats, chiots)
-  tarifs.html             comment se fixe le tarif + tableau des prestations
+  toilettage.html         les prestations (chiens, chats, NAC, premiers pas)
+  tarifs.html             grille compl?te (3 gabarits de chiens, options, chats, NAC)
   faq.html                questions fréquentes (FAQPage)
   contact.html            coordonnées, déroulé d'une réservation, accès
   mentions-legales.html   éditeur, hébergement, données, crédits
   404.html                page introuvable
   css/style.css           charte v1
   js/main.js              menu mobile, révélation, année
-  brand/                  patte-coeur, favicons, icônes PWA, sceau
-  fonts/                  woff2 auto-hébergés
-  img/                    photos d'illustration + og-image
+  brand/                  logo fourni, emblème détouré, favicons, icônes PWA
+  fonts/                  woff2 auto-hébergés (Fraunces, Nunito, Italianno, Caveat)
+  img/                    portrait d'Amélie, photo du stand, illustrations, og-image
   _headers                sécurité, cache, noindex maquette
   _redirects              URLs sans extension + anciennes adresses
   robots.txt, sitemap.xml, site.webmanifest

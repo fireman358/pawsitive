@@ -1,78 +1,88 @@
-# Charte graphique — Pawsitive Attitude by Amé
+# Charte graphique — La Pawsitive Attitude by Amé
 
-Charte **appliquée** dans `public/css/style.css`. Elle part d'une contrainte simple : un salon de toilettage comportemental doit inspirer le calme et la confiance, pas l'excitation du commerce de détail.
+Charte **appliquée** dans `public/css/style.css`. Elle est calée sur les supports réels d'Amélie : le flyer tarifaire, le roll-up du stand, l'image de présentation Facebook et ses deux logos. Ces supports font foi — la première version du site (vert pin / terracotta) a été abandonnée dès qu'ils sont arrivés.
 
 ## 1. Signes de marque
 
 | Signe | Fichier | Usage |
 |---|---|---|
-| Patte-cœur (coussinet en cœur, quatre doigts) | SVG inline (`#paw`) + `public/brand/paw-heart-1024.png` | En-tête, pied de page, favicon, héros, filigranes |
-| Sceau circulaire (anneau crème sur pin, patte-cœur or) | `public/brand/seal-1024.png` | Image de partage, impressions, kit papier |
-| Lockup typographique | HTML + CSS | `Pawsitive Attitude` en Fraunces, `by Amé` en Caveat, baseline en Nunito capitales |
+| Logo complet (patte bleu pâle, chat et chien au trait doré, bubbles) | `public/brand/logo-complet.png` | Impression, presse, supports papier |
+| Logo « texte » (La Pawsitive ATTITUDE + ciseaux) | `public/brand/logo-texte.png` | Réseaux sociaux, déclinaisons |
+| **Emblème** — chat et chien au trait, détourés en or | `public/brand/embleme.png` (+ `embleme-256.png`) | En-tête, pied de page, image de partage |
+| Patte pleine (icône) | `public/brand/icon-512.png`, favicons | Favicon, icône PWA |
 
-Le signe a été dessiné pour ce site : il n'existe pas de logo fourni par la cliente. **Si Amélie possède un logo, il remplace la patte-cœur** — il suffit de changer le `symbol` et les PNG de `brand/`.
+**Règle** : le logo d'Amélie n'est jamais redessiné ni déformé. L'en-tête du site reproduit le lockup **en texte HTML** (« La » en petites capitales, « Pawsitive » en script, « ATTITUDE » en capitales gravées) pour rester net à toutes les tailles ; c'est la seule entorse, validée par la cliente, et elle respecte la hiérarchie de son logo.
+
+L'emblème a été détouré depuis `logo-patte.png` (filtre de teinte/saturation sur l'or), il est donc fidèle au trait d'origine.
 
 ## 2. Palette
 
+Relevée sur les supports : `#15566A` (bleu des pilules du flyer), `#0E5A7B` (capitales du logo), `#046590` (fond de l'image « Qu'est-ce que le toilettage comportemental »), `#AB8F11` (script doré), `#D2E3ED` (patte bleu pâle), `#FDF8F2` (fond crème).
+
 | Rôle | Token | Hex | Usage |
 |---|---|---|---|
-| Pin profond | `--pine` | `#1E3A32` | Titres, boutons, bandeau des piliers |
-| Pin de nuit | `--pine-deep` | `#142B25` | Pied de page, section contact |
-| Pin adouci | `--pine-soft` | `#2C4C41` | Survols, aplats secondaires |
-| Sauge | `--sage` | `#8FA79A` | Filets, icônes discrètes |
-| Sauge claire | `--sage-light` | `#DCE4DA` | Séparateurs, fonds doux |
-| Crème | `--cream` | `#F7F2E8` | Fond principal |
-| Sable | `--sand` | `#EEE3D0` | Alternance de sections, encadrés |
-| Sable profond | `--sand-deep` | `#E2D3B8` | Cadres photo en attente de chargement |
-| Ivoire | `--ivory` | `#FFFCF5` | Cartes, panneaux |
-| Terracotta | `--terracotta` | `#C2704E` | Accents, icônes, filets décoratifs |
-| Terracotta texte | `--terracotta-deep` | `#9C4F2C` | Sur-titres, liens, prix, numéros d'étape |
-| Ocre | `--ochre` | `#D9A45B` | Accents sur fond sombre |
-| Encre | `--ink` | `#221F1B` | Corps de texte |
-| Encre douce | `--ink-soft` | `#5C5347` | Texte secondaire |
+| Bleu pétrole | `--teal` | `#15566A` | Titres, boutons, bandeaux |
+| Bleu de nuit | `--teal-deep` | `#0B3B4C` | Pied de page, section contact |
+| Bleu adouci | `--teal-soft` | `#246B84` | Survols, aplats secondaires |
+| Bleu océan | `--ocean` | `#046590` | Focus clavier, liens sur fond clair |
+| Bleu pâle | `--sky` | `#E6EFF4` | Alternance de sections |
+| Bleu pâle soutenu | `--sky-deep` | `#D2E3ED` | Cadres photo, badges |
+| Ardoise | `--slate` | `#93AEBA` | Filets, libellés discrets |
+| Crème | `--cream` | `#FDF8F2` | Fond principal |
+| Ivoire | `--ivory` | `#FFFFFF` | Cartes, panneaux |
+| Or | `--gold` | `#AB8F11` | Filets, icônes, puces |
+| Or d'affichage | `--gold-display` | `#9E8310` | Grands titres en italique (H1) |
+| Or texte | `--gold-text` | `#7A6410` | Sur-titres, liens, prix, signatures |
+| Or clair | `--gold-light` | `#E3C878` | Texte et accents sur fond sombre |
+| Encre | `--ink` | `#10262F` | Corps de texte |
+| Encre douce | `--ink-soft` | `#4C6470` | Texte secondaire |
 
 ### Contrastes — règles
 
-- Corps : encre `#221F1B` sur crème `#F7F2E8` ≈ **13,6:1**.
-- Terracotta `#C2704E` sur ivoire : **3,6:1** → **jamais** pour du texte courant. Réservé aux filets, icônes, pointillés.
-- Terracotta texte `#9C4F2C` sur ivoire : **5,8:1** → sur-titres, liens, libellés.
-- Ocre `#D9A45B` sur pin `#1E3A32` : **5,5:1** → OK sur fond sombre.
-- Sauge `#8FA79A` sur pin : **4,8:1** → OK pour du texte secondaire sur fond sombre.
-- Boutons : crème sur pin = **12:1** ; crème sur terracotta texte = **5,8:1**.
+- Crème `#FDF8F2` sur bleu pétrole `#15566A` : **7,9:1** → boutons et titres sur fond sombre.
+- Encre `#10262F` sur crème : **13,9:1**.
+- Or `#AB8F11` sur crème : **2,9:1** → **décor uniquement** (filets, icônes, points de liste). Jamais pour un paragraphe.
+- Or texte `#7A6410` sur crème : **5,4:1** → sur-titres, liens, prix, signatures.
+- Or d'affichage `#9E8310` : **3,4:1** → réservé aux très grands caractères (H1 en italique, 40 px et plus).
+- Or clair `#E3C878` sur bleu pétrole : **5,2:1** → libellés et accents sur fond sombre.
+- Bleu pâle `#E6EFF4` sur bleu pétrole : **10:1**.
+- Le doré ne sert jamais de couleur de texte courant : c'est la règle qui distingue un site soigné d'un site « luxe » illisible.
 
 ## 3. Typographie
 
 | Rôle | Police | Réglages |
 |---|---|---|
-| Titres, chiffres, prix | **Fraunces** (variable 300–700) | 28–64 px, 400/500/600, interlettrage −0,015 em |
+| Titres, prix, chiffres | **Fraunces** (variable 300–700) | 28–64 px, 400/500/600, interlettrage −0,015 em |
 | Corps & interface | **Nunito Sans** (variable 400–700) | 16,5 px, interligne 1,72 |
-| Signature, « by Amé », mots manuscrits | **Caveat** (400–700) | 20–34 px, en terracotta texte ou ocre |
+| Wordmark, « by Amé », signatures | **Italianno** (400) | 20–82 px, en or |
+| Annotations manuscrites (« Ma priorité ? », « Douceur, patience et confiance avant tout ») | **Caveat** (400–700) | 20–36 px, en or texte |
 
-Les trois woff2 sont dans `public/fonts/` en sous-ensemble latin (couvre accents français, `œ`, `€`, apostrophe typographique) avec `font-display: swap`. Aucun appel à Google Fonts.
+Quatre woff2 dans `public/fonts/`, sous-ensemble latin (accents français, `œ`, `€`, apostrophe typographique), `font-display: swap`. Aucun appel à Google Fonts.
 
-Fraunces utilise par défaut des **chiffres elzéviriens** : `font-variant-numeric: lining-nums` est appliqué aux titres, au code 404 et aux prix pour garder des hauteurs alignées.
+Fraunces utilise des chiffres elzéviriens par défaut : `font-variant-numeric: lining-nums` est appliqué aux titres, aux prix et au code 404.
 
 ## 4. Motifs
 
-- Photo du héros en **arche** (rayons 260 px en haut), avec un anneau ocre décalé de 14 px et une légère ombre interne.
-- Portrait ovale « pierre tombale » dans la section toiletteuse (rayons 50 %/34 %).
-- Cartes ivoire, bordure 1 px encre 10 %, rayon 26 px, élévation douce au survol (translation −5 px).
-- Boutons **pilule** (rayon 999 px) : pin plein pour l'action principale, contour pin pour la secondaire.
-- Séparateurs à filet fin + patte-cœur centrée.
-- Grain de papier très léger (`feTurbulence` en data URI, opacité 5,5 %) sur les sections claires, jamais sur les photos.
-- Numéros d'étape `01 / 02 / 03` en Fraunces terracotta, filet au-dessus.
+- Photo du héros en **arche** (rayons 260 px), anneau doré décalé de 14 px, ombre interne légère.
+- Portrait d'Amélie en « pierre tombale » (rayons 50 %/34 %) avec l'emblème en pastille.
+- Bandeau des valeurs sur fond bleu pétrole, 4 pictogrammes au trait doré.
+- Cartes ivoire, bordure 1 px bleu 12 %, rayon 26 px, élévation douce au survol.
+- Boutons **pilule** (999 px) : plein bleu pétrole pour l'action principale, contour pour la secondaire.
+- Puces de catégorie (tarifs) : pilules bleu pétrole, capitales espacées.
+- Signal d'apaisement : carte à liseré doré en haut, numéro `01–05` en Fraunces.
+- Grain de papier très léger sur les sections claires, jamais sur les photos.
 
 ## 5. À faire / à ne pas faire
 
 | ✅ | ❌ |
 |---|---|
-| Patte-cœur réelle, pin + crème, terracotta en accent | Cœur « love » générique, rose bonbon, pattes clipart |
-| Photos d'animaux en gros plan, lumière douce | Photos de stock avec logo ou filigrane |
-| Fraunces pour les titres, Nunito pour le texte courant | Comic Sans, Poppins, Montserrat |
-| Terracotta **texte** pour les petites tailles | Terracotta clair `#C2704E` en texte 15 px |
+| Logo d'Amélie, or `#AB8F11`, bleu `#15566A` | Vert pin / terracotta (première version, abandonnée) |
+| Or **texte** `#7A6410` sous 20 px | Or clair en texte courant sur crème |
+| Photos réelles (Amélie, stand) + illustrations annoncées | Photo de stock présentée comme un client |
+| Italianno pour le script, Caveat pour les annotations | Deux scripts concurrents dans le même bloc |
 | Fontes auto-hébergées | `@import` Google Fonts |
-| Photos annoncées comme illustrations | Photo de stock présentée comme un client |
+| Prix en or texte, alignés à droite | Prix en or clair sur fond clair |
 
 ## 6. Signature Edukisto
 
-Le crédit « Site conçu avec soin par Edukisto » reprend l'étoile de la marque Edukisto en **monochrome** (`currentColor`), avec le cœur intérieur évidé sur la couleur du fond. Règle : le crédit reste discret (0,78 rem, gris sauge), ne prend jamais la couleur d'accent du site et ne concurrence pas la marque de la cliente.
+Le crédit « Site conçu avec soin par Edukisto » reprend l'étoile Edukisto en **monochrome** (`currentColor`, cœur évidé sur la couleur du fond), en sauge sur le pied de page bleu de nuit. Il reste discret (0,78 rem) et ne prend jamais l'or ni le bleu de la cliente.

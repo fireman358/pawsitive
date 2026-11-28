@@ -1,6 +1,23 @@
 # -*- coding: utf-8 -*-
 from core import *
 
+SIGNALS = [
+    ("Se lécher le nez", "Un signe d'apaisement très courant : l'animal cherche à désamorcer une situation."),
+    ("Bâiller", "Souvent pris pour de la fatigue — c'est aussi une façon de relâcher la tension."),
+    ("Détourner la tête", "Il coupe le contact visuel pour prendre de la distance. On respecte ce retrait."),
+    ("Reculer, baisser la tête", "Le corps se tasse, la queue descend : la peur monte d'un cran."),
+    ("Se figer", "Immobilité totale, regard fixe. C'est le signal le plus sérieux : on s'arrête."),
+]
+
+signals_html = "".join(
+    """
+        <div class="signal reveal" data-delay="%d">
+          <span class="signal-num">%02d</span>
+          <h3>%s</h3>
+          <p>%s</p>
+        </div>""" % (i, i + 1, t, d) for i, (t, d) in enumerate(SIGNALS)
+)
+
 body = """
   <section class="page-hero">
     <div class="wrap">
@@ -12,6 +29,34 @@ body = """
   </section>
 
   <section class="section section-cream grain">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="eyebrow">Qu'est-ce que c'est&nbsp;?</p>
+        <h2>Une philosophie de vie, pas une technique de vente</h2>
+      </div>
+      <div class="grid-2 u-start">
+        <div class="prose reveal">
+          <p>Le toilettage comportemental consiste à appliquer les principes d'éducation et d'apprentissage en <strong>renforcement positif</strong> tout au long du toilettage, afin d'établir une relation de confiance avec votre chien ou votre chat.</p>
+          <p>Que votre animal ait peur, qu'il soit agressif ou qu'il soit un vrai petit ange, l'objectif reste le même : <strong>récompenser les bons comportements</strong>. Pas de contrainte, pas de « il faut qu'il se laisse faire ». On avance par petits pas, et chaque pas accepté est valorisé.</p>
+        </div>
+        <div class="reveal" data-delay="1">
+          <blockquote class="approach-quote u-mt-0">
+            « Le bien-être et le respect de l'animal passent avant la beauté, car la santé peut être affectée à long terme. Certains problèmes de santé ou comportementaux seront même impossibles à réparer. <em>Il vaut mieux prévenir que guérir.</em> »
+            <cite>Amélie Patte — formation Feel Dog</cite>
+          </blockquote>
+          <div class="panel u-mt-panel">
+            <h3>%(check)s Deux formations, une même ligne</h3>
+            <ul>
+              <li><strong>Toilettage comportemental</strong> — école Feel Dog.</li>
+              <li><strong>Premiers secours canin &amp; félin</strong> — certificat Humanimal, 14 heures de formation.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-sky">
     <div class="wrap">
       <div class="grid-2">
         <div class="panel reveal">
@@ -29,14 +74,28 @@ body = """
             <li>Lire les signaux avant qu'ils deviennent des problèmes.</li>
             <li>Proposer chaque geste, le récompenser, s'arrêter quand ça bloque.</li>
             <li>Fractionner : un peu aujourd'hui, le reste la prochaine fois.</li>
-            <li>Laisser le chien ou le chat libre de ses mouvements sur la table.</li>
+            <li>Laisser le chien, le chat ou le lapin libre de ses mouvements sur la table.</li>
           </ul>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="section section-sand">
+  <section class="section section-cream">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="eyebrow">Les signaux d'apaisement</p>
+        <h2>Ce que dit un animal sur une table de toilettage</h2>
+        <p class="lead">Un animal stressé essaie de se calmer avant de se défendre. Ces cinq signaux sont ceux qu'on observe le plus souvent — et ce qu'on en fait.</p>
+      </div>
+      <div class="signals">
+%(signals)s
+      </div>
+      <p class="signals-note reveal">%(heart)s <span>Il a besoin de douceur et de patience — pas d'un animal « qui exagère ».</span></p>
+    </div>
+  </section>
+
+  <section class="section section-sky">
     <div class="wrap">
       <div class="approach-grid">
         <div class="reveal">
@@ -64,7 +123,7 @@ body = """
               <span class="step-num">03</span>
               <div>
                 <h3>Le soin</h3>
-                <p>Brossage, bain, séchage, coupe : par étapes courtes, avec des pauses. Si le seuil est atteint, on arrête et on reprend plus tard — sans dramatiser.</p>
+                <p>Brossage, bain, séchage, coupe : par étapes courtes, avec des pauses et des récompenses. Si le seuil est atteint, on arrête et on reprend plus tard.</p>
               </div>
             </li>
             <li class="step">
@@ -95,33 +154,6 @@ body = """
   <section class="section section-cream">
     <div class="wrap">
       <div class="sec-head reveal">
-        <p class="eyebrow">Lire les signaux</p>
-        <h2>Ce que dit un animal sur une table de toilettage</h2>
-        <p class="lead">La plupart des « chiens difficiles » parlent en réalité très clairement. Voici ce qu'on regarde, et ce qu'on en fait.</p>
-      </div>
-      <div class="grid-3">
-        <div class="panel reveal">
-          <h3>Stress léger</h3>
-          <p class="u-muted">Léchage de nez, bâillements, détournement du regard, patte levée.</p>
-          <p class="u-mb-0"><strong>On ralentit</strong>, on parle doucement, on fait une pause.</p>
-        </div>
-        <div class="panel reveal" data-delay="1">
-          <h3>Peur installée</h3>
-          <p class="u-muted">Oreilles plaquées, queue basse ou rentrée, corps tassé, tremblements.</p>
-          <p class="u-mb-0"><strong>On s'arrête.</strong> On ne passe pas au geste suivant « tant qu'on y est ».</p>
-        </div>
-        <div class="panel reveal" data-delay="2">
-          <h3>Seuil atteint</h3>
-          <p class="u-muted">Immobilité totale, regard fixe, grognement, tentative de fuite.</p>
-          <p class="u-mb-0"><strong>Fin de la séance.</strong> On en reparle, et on revient autrement.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section section-sand">
-    <div class="wrap">
-      <div class="sec-head reveal">
         <p class="eyebrow">Pour qui&nbsp;?</p>
         <h2>Les animaux qui en profitent le plus</h2>
       </div>
@@ -139,20 +171,20 @@ body = """
           <p>Moins souples, parfois douloureux, souvent fatigués. On adapte la position, la durée, et on évite les contorsions inutiles.</p>
         </div>
         <div class="panel reveal" data-delay="3">
-          <h3>%(paw)s Les chats</h3>
-          <p>Un chat n'obéit pas : il consent. Tout le travail consiste à obtenir ce consentement, sans le coincer ni le surprendre.</p>
+          <h3>%(paw)s Chats et petits compagnons</h3>
+          <p>Un chat n'obéit pas : il consent. Tout le travail consiste à obtenir ce consentement, sans le coincer ni le surprendre — et c'est encore plus vrai pour un lapin.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="section section-cream">
+  <section class="section section-sky">
     <div class="wrap wrap-narrow">
-      <div class="sec-head reveal">
+      <div class="sec-head center reveal">
         <p class="eyebrow">Nos limites, dites franchement</p>
         <h2>Il y a des jours où on ne fait pas tout</h2>
       </div>
-      <div class="prose reveal">
+      <div class="prose u-center reveal">
         <p>Un toilettage comportemental n'est pas une promesse de résultat immédiat. Si un animal arrive dans un état de stress qui ne redescend pas, la séance s'arrête : le forcer produirait exactement ce qu'on cherche à éviter.</p>
         <p>Dans certains cas, un travail préalable avec un vétérinaire comportementaliste ou un éducateur est nécessaire — je vous le dis plutôt que de vous faire payer une séance qui n'aurait pas de sens.</p>
       </div>
@@ -170,7 +202,9 @@ body = """
     "x": ico("x"),
     "check": ico("check"),
     "paw": ico("paw"),
+    "heart": ico("heart"),
     "info": ico("info"),
+    "signals": signals_html,
     "cta": cta_band(),
 }
 
@@ -178,14 +212,14 @@ jsonld = ld(breadcrumb_ld([("Accueil", "/"), ("L'approche comportementale", "/co
     "@context": "https://schema.org",
     "@type": "Service",
     "name": "Toilettage comportemental",
-    "serviceType": "Toilettage comportemental pour chiens et chats",
+    "serviceType": "Toilettage comportemental pour chiens, chats et petits compagnons",
     "provider": {"@id": SITE + "/#salon"},
-    "areaServed": "Écaussinnes et alentours",
-    "description": "Toilettage respectueux du rythme et des émotions de l'animal : observation des signaux, gestes proposés et récompensés, séances fractionnées.",
+    "areaServed": "Écaussinnes-d'Enghien et alentours",
+    "description": "Toilettage respectueux du rythme et des émotions de l'animal : renforcement positif, lecture des signaux d'apaisement, gestes proposés et récompensés, séances fractionnées.",
     "url": SITE + "/comportement",
 })
 
 page("comportement.html",
-     title="Le toilettage comportemental — Pawsitive Attitude by Amé, Écaussinnes",
-     desc="Toiletter sans contraindre : lire les signaux de stress, fractionner les gestes, respecter le seuil de l'animal. L'approche de Pawsitive Attitude, Écaussinnes.",
+     title="Le toilettage comportemental — La Pawsitive Attitude by Amé, Écaussinnes",
+     desc="Renforcement positif, lecture des signaux d'apaisement, gestes proposés et récompensés : la méthode de La Pawsitive Attitude, à Écaussinnes-d'Enghien.",
      body=body, canonical="/comportement", jsonld=jsonld, active="comportement")

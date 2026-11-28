@@ -38,13 +38,11 @@ ICONS = {
 }
 
 PAW_PATHS = (
-    '<ellipse cx="29.5" cy="38.6" rx="6.2" ry="8.6" transform="rotate(-20 29.5 38.6)"/>'
-    '<ellipse cx="43" cy="31" rx="6.2" ry="8.6" transform="rotate(-7 43 31)"/>'
-    '<ellipse cx="57" cy="31" rx="6.2" ry="8.6" transform="rotate(7 57 31)"/>'
-    '<ellipse cx="70.5" cy="38.6" rx="6.2" ry="8.6" transform="rotate(20 70.5 38.6)"/>'
-    '<circle cx="40" cy="56" r="9.4"/>'
-    '<circle cx="60" cy="56" r="9.4"/>'
-    '<path d="M31.1 56.3H68.9L50 74Z"/>'
+    '<ellipse cx="27.5" cy="37" rx="6.6" ry="9" transform="rotate(-22 27.5 37)"/>'
+    '<ellipse cx="43" cy="29.5" rx="6.6" ry="9" transform="rotate(-7 43 29.5)"/>'
+    '<ellipse cx="57" cy="29.5" rx="6.6" ry="9" transform="rotate(7 57 29.5)"/>'
+    '<ellipse cx="72.5" cy="37" rx="6.6" ry="9" transform="rotate(22 72.5 37)"/>'
+    '<ellipse cx="50" cy="61" rx="15" ry="13"/>'
 )
 
 EDUKISTO_MARK = (
@@ -52,7 +50,7 @@ EDUKISTO_MARK = (
     '<path d="M32 3l5.2 18.2 10.8-5.2-5.2 10.8L61 32l-18.2 5.2 5.2 10.8-10.8-5.2L32 61l-5.2-18.2'
     '-10.8 5.2 5.2-10.8L3 32l18.2-5.2-5.2-10.8 10.8 5.2z" fill="currentColor"/>'
     '<path d="M32 32c-1.6-2-3-3.1-4.8-3.1a4.7 4.7 0 1 0 0 9.4c1.8 0 3.2-1.1 4.8-3.1 1.6 2 3 3.1 4.8 3.1'
-    'a4.7 4.7 0 1 0 0-9.4c-1.8 0-3.2 1.1-4.8 3.1z" fill="none" stroke="var(--pine-deep)" stroke-width="2.2"/></svg>'
+    'a4.7 4.7 0 1 0 0-9.4c-1.8 0-3.2 1.1-4.8 3.1z" fill="none" stroke="var(--teal-deep)" stroke-width="2.2"/></svg>'
 )
 
 
@@ -86,9 +84,9 @@ def header(active):
 <header class="site-header">
   <div class="wrap">
     <a class="brand" href="/">
-      %(paw)s
+      <img class="brand-mark" src="/brand/embleme-256.png" alt="" width="256" height="256" fetchpriority="high" decoding="async">
       <span class="brand-text">
-        <span class="brand-name">Pawsitive Attitude</span>
+        <span class="brand-name"><span class="brand-la">La</span><span class="brand-script">Pawsitive</span><span class="brand-caps">Attitude</span></span>
         <span class="brand-sub">
           <span class="brand-by">by Amé</span>
           <span class="brand-baseline">Toilettage comportemental</span>
@@ -106,7 +104,7 @@ def header(active):
     </button>
   </div>
 </header>
-""" % {"paw": ico("paw", "brand-mark"), "links": links}
+""" % {"links": links}
 
 
 def footer():
@@ -115,20 +113,20 @@ def footer():
     <div class="footer-top">
       <div class="footer-brand">
         <div class="footer-lockup">
-          %(paw)s
+          <img class="footer-mark" src="/brand/embleme-256.png" alt="" width="256" height="256" loading="lazy" decoding="async">
           <div>
-            <p class="footer-name">Pawsitive Attitude</p>
+            <p class="footer-name"><span class="footer-la">La</span> Pawsitive <span class="footer-caps">Attitude</span></p>
             <p class="footer-by">by Amé</p>
           </div>
         </div>
-        <p>Toilettage comportemental pour chiens et chats, à Écaussinnes. Un animal à la fois, le temps qu'il faut.</p>
+        <p>Toilettage bien-être &amp; comportemental pour chiens, chats et petits compagnons, à Écaussinnes-d'Enghien. Un animal à la fois, le temps qu'il faut.</p>
       </div>
       <div class="footer-col">
         <h3>Le salon</h3>
         <ul>
           <li><a href="/comportement">L'approche comportementale</a></li>
           <li><a href="/toilettage">Les prestations</a></li>
-          <li><a href="/tarifs">Tarifs &amp; devis</a></li>
+          <li><a href="/tarifs">Tarifs</a></li>
           <li><a href="/faq">Questions fréquentes</a></li>
         </ul>
       </div>
@@ -138,12 +136,12 @@ def footer():
           <li><a href="/contact">Prendre rendez-vous</a></li>
           <li><a href="tel:+32499382168">0499 38 21 68</a></li>
           <li><a href="mailto:patte.amelie@gmail.com">patte.amelie@gmail.com</a></li>
-          <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Rue+des+Digues+3,+7190+Ecaussinnes,+Belgique" target="_blank" rel="noopener">Rue des Digues 3, Écaussinnes<span class="sr-only"> (nouvel onglet)</span></a></li>
+          <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Rue+des+Digues+3,+7190+Ecaussinnes,+Belgique" target="_blank" rel="noopener">Rue des Digues 3, Écaussinnes-d'Enghien<span class="sr-only"> (nouvel onglet)</span></a></li>
         </ul>
       </div>
     </div>
     <div class="footer-bottom">
-      <p class="footer-legal">© <span id="year">2026</span> Pawsitive Attitude by Amé — Amélie Patte, personne physique — Rue des Digues 3, 7190 Écaussinnes — TVA BE 0827.539.266<br>
+      <p class="footer-legal">© <span id="year">2026</span> La Pawsitive Attitude by Amé — Amélie Patte, personne physique — Rue des Digues 3, 7190 Écaussinnes-d'Enghien — TVA BE 0827.539.266<br>
         <a href="/mentions-legales">Mentions légales</a> · <a href="/sitemap.xml">Plan du site</a></p>
       <a class="credit" href="https://edukisto.win" target="_blank" rel="noopener">
         %(edu)s
@@ -152,7 +150,7 @@ def footer():
     </div>
   </div>
 </footer>
-""" % {"paw": ico("paw", "footer-paw"), "edu": EDUKISTO_MARK}
+""" % {"edu": EDUKISTO_MARK}
 
 
 def head(title, desc, *, canonical="/", og_image="/img/og-image.jpg", jsonld="", extra=""):
@@ -164,11 +162,11 @@ def head(title, desc, *, canonical="/", og_image="/img/og-image.jpg", jsonld="",
   <title>%(title)s</title>
   <meta name="description" content="%(desc)s">
   <link rel="canonical" href="%(canonical)s">
-  <meta name="theme-color" content="#1E3A32">
+  <meta name="theme-color" content="#15566A">
   <meta name="author" content="Amélie Patte">
 
   <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Pawsitive Attitude by Amé">
+  <meta property="og:site_name" content="La Pawsitive Attitude by Amé">
   <meta property="og:locale" content="fr_BE">
   <meta property="og:title" content="%(title)s">
   <meta property="og:description" content="%(desc)s">
@@ -176,7 +174,7 @@ def head(title, desc, *, canonical="/", og_image="/img/og-image.jpg", jsonld="",
   <meta property="og:image" content="%(og_image)s">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Pawsitive Attitude by Amé — toilettage comportemental à Écaussinnes">
+  <meta property="og:image:alt" content="La Pawsitive Attitude by Amé — toilettage comportemental à Écaussinnes-d'Enghien">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="%(title)s">
   <meta name="twitter:description" content="%(desc)s">
@@ -187,9 +185,10 @@ def head(title, desc, *, canonical="/", og_image="/img/og-image.jpg", jsonld="",
   <link rel="apple-touch-icon" sizes="180x180" href="/brand/apple-touch-icon-180.png">
   <link rel="manifest" href="/site.webmanifest">
 
+  <link rel="preload" href="/fonts/italianno.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fonts/nunito.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/css/style.css?v=20261128">
+  <link rel="stylesheet" href="/css/style.css?v=20261128b">
   <script>
     document.documentElement.classList.add('js');
     window.setTimeout(function () {
@@ -249,7 +248,7 @@ def cta_band(title="Prendre rendez-vous",
              text="Les places sont volontairement limitées : un animal à la fois, le temps qu'il faut. Un message ou un appel suffit pour réserver la vôtre.",
              eyebrow="Contact"):
     return """
-  <section class="section section-pine section-contact grain" id="contact">
+  <section class="section section-teal section-contact grain" id="contact">
     <div class="wrap">
       <div class="sec-head reveal">
         <p class="eyebrow">%s</p>

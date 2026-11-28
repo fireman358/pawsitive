@@ -30,7 +30,7 @@ Le site est une **maquette** : il est en `noindex` volontaire. Tout le travail S
 | `/comportement` | `Service` + `BreadcrumbList` |
 | `/toilettage` | `ItemList` de `Service` + `BreadcrumbList` |
 | `/tarifs` | `OfferCatalog` + `BreadcrumbList` |
-| `/faq` | `FAQPage` (12 questions) + `BreadcrumbList` |
+| `/faq` | `FAQPage` (14 questions) + `BreadcrumbList` |
 | `/contact` | `ContactPage` + `BreadcrumbList` |
 | `/mentions-legales` | `BreadcrumbList` |
 
@@ -69,7 +69,7 @@ Le site est une **maquette** : il est en `noindex` volontaire. Tout le travail S
 - « toilettage comportemental Belgique »
 - « toilettage chien anxieux »
 
-Les trois premiers sont dans les titres, H1 et descriptions. Les deux suivants structurent `/comportement` et la FAQ. Aucune répétition artificielle : le contenu reste écrit pour un humain.
+Les prix (35 ? 75 ?) sont d?sormais dans la description de `/tarifs` : c'est la requ?te la plus fr?quente en local. Les trois premiers mots-cl?s sont dans les titres, H1 et descriptions. Les deux suivants structurent `/comportement` et la FAQ. Aucune répétition artificielle : le contenu reste écrit pour un humain.
 
 ## Suivi
 

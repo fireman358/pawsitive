@@ -18,8 +18,8 @@ body = """
         <h2>Éditeur du site</h2>
         <p>Le site <strong>pawsitive-attitude.be</strong> est édité par&nbsp;:</p>
         <ul>
-          <li><strong>Amélie Patte</strong>, personne physique exerçant sous le nom commercial «&nbsp;Pawsitive Attitude by Amé&nbsp;».</li>
-          <li>Siège d'exploitation&nbsp;: rue des Digues 3, 7190 Écaussinnes, Belgique.</li>
+          <li><strong>Amélie Patte</strong>, personne physique exerçant sous le nom commercial «&nbsp;La Pawsitive Attitude by Amé&nbsp;».</li>
+          <li>Siège d'exploitation&nbsp;: rue des Digues 3, 7190 Écaussinnes-d'Enghien, Belgique.</li>
           <li>Numéro d'entreprise (TVA)&nbsp;: <strong>BE 0827.539.266</strong>.</li>
           <li>Téléphone&nbsp;: <a href="tel:+32499382168">0499 38 21 68</a> — e-mail&nbsp;: <a href="mailto:patte.amelie@gmail.com">patte.amelie@gmail.com</a>.</li>
           <li>Activité&nbsp;: toilettage comportemental pour chiens et chats (code NACE 96.99301 — toilettage d'animaux domestiques).</li>
@@ -31,7 +31,7 @@ body = """
 
         <h2>Propriété intellectuelle</h2>
         <p>Les textes, la charte graphique, les illustrations et les photographies présentes sur ce site sont protégés. Toute reproduction ou réutilisation, même partielle, sans autorisation écrite est interdite.</p>
-        <p>La marque «&nbsp;Pawsitive Attitude by Amé&nbsp;», le sceau et le monogramme sont des signes distinctifs de l'éditeur.</p>
+        <p>La marque «&nbsp;La Pawsitive Attitude by Amé&nbsp;», le logo (patte, chat et chien au trait) et la signature sont des signes distinctifs de l'éditeur.</p>
 
         <h2>Données personnelles</h2>
         <p>Ce site ne dépose <strong>aucun cookie</strong> publicitaire ou de mesure d'audience, n'utilise aucun outil de suivi tiers et ne contient <strong>aucun formulaire</strong> de collecte de données.</p>
@@ -55,8 +55,9 @@ body = """
 
         <h2>Crédits</h2>
         <ul>
-          <li><strong>Photographies</strong>&nbsp;: images d'illustration sous licence libre <a href="https://www.pexels.com/license/" target="_blank" rel="noopener">Pexels<span class="sr-only"> (nouvel onglet)</span></a>, à remplacer par les photos réelles du salon et de ses clients.</li>
-          <li><strong>Typographies</strong>&nbsp;: Fraunces, Nunito Sans et Caveat, sous licence SIL Open Font License, auto-hébergées.</li>
+          <li><strong>Photographies</strong>&nbsp;: le portrait d'Amélie Patte et la photo du stand sont fournis par l'éditrice. Les autres images (bain, salon, animaux) sont des illustrations sous licence libre <a href="https://www.pexels.com/license/" target="_blank" rel="noopener">Pexels<span class="sr-only"> (nouvel onglet)</span></a>, à remplacer par des photos réelles du salon.</li>
+          <li><strong>Logo</strong>&nbsp;: création d'Amélie Patte, reproduit sans modification.</li>
+          <li><strong>Typographies</strong>&nbsp;: Fraunces, Nunito Sans, Italianno et Caveat, sous licence SIL Open Font License, auto-hébergées.</li>
           <li><strong>Conception et développement</strong>&nbsp;: <a href="https://edukisto.win" target="_blank" rel="noopener">Edukisto<span class="sr-only"> (nouvel onglet)</span></a>.</li>
         </ul>
 
@@ -68,6 +69,6 @@ body = """
 jsonld = ld(breadcrumb_ld([("Accueil", "/"), ("Mentions légales", "/mentions-legales")]))
 
 page("mentions-legales.html",
-     title="Mentions légales — Pawsitive Attitude by Amé",
-     desc="Éditeur, hébergement, propriété intellectuelle, données personnelles, cookies, médiation et crédits du site Pawsitive Attitude by Amé.",
+     title="Mentions légales — La Pawsitive Attitude by Amé",
+     desc="Éditeur, hébergement, propriété intellectuelle, données personnelles, cookies, médiation et crédits du site La Pawsitive Attitude by Amé.",
      body=body, canonical="/mentions-legales", jsonld=jsonld)

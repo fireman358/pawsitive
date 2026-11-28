@@ -2,13 +2,20 @@
 from core import *
 
 QA = [
+    ("Combien coûte un toilettage&nbsp;?",
+     "Pour un chien : de 35 à 42 € pour un petit chien (bain + brushing), 45 à 55 € pour un chien moyen, et 55 €/heure pour un grand chien. "
+     "Avec tonte ou coupe, comptez 40 à 45 € (petit), 50 à 60 € (moyen), 65 €/heure (grand). Pour un chat : de 25 à 75 €. "
+     "Les lapins et cochons d'inde vont de 5 à 45 €. Tout est détaillé sur la page Tarifs."),
     ("Mon chien est anxieux, peureux ou réactif : est-ce que c'est possible&nbsp;?",
-     "Oui, et c'est souvent pour ces animaux qu'on travaille ainsi. La séance sera plus courte, fractionnée, avec des pauses. "
+     "Oui, et c'est souvent pour ces animaux qu'on travaille ainsi. La séance sera plus courte, fractionnée, avec des pauses et des récompenses. "
      "Selon son état, on ne fera peut-être pas tout du premier coup — mais ce qui sera fait le sera sans le mettre en difficulté. "
      "Prévenez-moi à la réservation : je prévois le temps nécessaire."),
     ("Combien de temps dure une séance&nbsp;?",
-     "Cela dépend de la taille, du pelage et du tempérament. Un premier rendez-vous est toujours plus long qu'un entretien, parce que "
-     "la découverte fait partie du travail. Le temps prévu est annoncé avec le devis."),
+     "Cela dépend du gabarit, du pelage et du tempérament. Un premier rendez-vous est toujours plus long qu'un entretien, parce que "
+     "la découverte fait partie du travail. Au-delà de 1 h 30, un supplément de 15 € s'applique — annoncé avant, jamais après."),
+    ("Vous déplacez-vous à domicile&nbsp;?",
+     "Oui, possibilité de venir chercher votre animal à domicile pour un forfait de 5 € jusqu'à 15 km. C'est pratique pour les animaux "
+     "qui stressent en voiture, ou pour les propriétaires moins mobiles."),
     ("Pourquoi y a-t-il si peu de places&nbsp;?",
      "Parce qu'il n'y a qu'un animal à la fois, sans chevauchement de rendez-vous. C'est la condition pour rester calme, attentif et "
      "disponible du début à la fin. Les disponibilités sont donc limitées, surtout en période de vacances."),
@@ -18,9 +25,9 @@ QA = [
     ("Est-ce que vous endormez ou tranquillisez les animaux&nbsp;?",
      "Non. Aucune sédation n'est pratiquée : c'est un acte vétérinaire. Si un animal est trop en stress pour un soin serein, "
      "on s'arrête et on en reparle — parfois avec l'appui d'un vétérinaire comportementaliste."),
-    ("Prenez-vous les chats&nbsp;?",
-     "Oui. Bain, brossage, retrait de nœuds, entretien des oreilles et des contours des yeux. Le chat est laissé libre de ses "
-     "mouvements : on obtient sa coopération, on ne la force pas."),
+    ("Prenez-vous les chats, les lapins et les cochons d'inde&nbsp;?",
+     "Oui. Pour les chats : toilettage complet avec ou sans démêlage, toilettage sans bain, spécial Sphynx, coupe des ongles. "
+     "Pour les lapins et cochons d'inde : brossage, démêlage, bain, tonte et coupe des ongles, avec une manipulation très douce."),
     ("À partir de quel âge peut-on venir&nbsp;?",
      "Le plus tôt est le mieux, dès que le chiot est vacciné et que le vétérinaire donne son accord. Une première visite avant "
      "6 mois, même courte, facilite énormément les toilettages suivants."),
@@ -32,9 +39,9 @@ QA = [
      "pour la fois suivante. Forcer produirait l'inverse de ce qu'on cherche."),
     ("Comment prendre rendez-vous&nbsp;?",
      "Par téléphone au 0499 38 21 68, ou par e-mail à patte.amelie@gmail.com avec la race, l'âge et une photo si possible. "
-     "Je confirme chaque rendez-vous personnellement."),
+     "Uniquement sur rendez-vous : je confirme chaque rendez-vous personnellement."),
     ("Où se trouve le salon et comment venir&nbsp;?",
-     "Rue des Digues 3, à Écaussinnes (7190), en Hainaut. Un lien d'itinéraire Google Maps est disponible sur la page Contact. "
+     "Rue des Digues 3, à Écaussinnes-d'Enghien (7190), en Hainaut. Un lien d'itinéraire Google Maps est disponible sur la page Contact. "
      "Le salon se trouve en zone résidentielle : prévoyez quelques minutes pour vous garer."),
     ("Faut-il apporter quelque chose&nbsp;?",
      "Votre animal, sa laisse ou son sac de transport, et si possible son carnet de santé pour un premier rendez-vous. "
@@ -55,7 +62,7 @@ body = """
 %(bc)s
       <p class="eyebrow">Questions fréquentes</p>
       <h1>Ce qu'on me demande le plus souvent</h1>
-      <p class="lead">Douze questions posées avant un premier rendez-vous — et des réponses franches, y compris quand elles ne sont pas commerciales.</p>
+      <p class="lead">Quatorze questions posées avant un premier rendez-vous — et des réponses franches, y compris quand elles ne sont pas commerciales.</p>
     </div>
   </section>
 
@@ -77,13 +84,13 @@ jsonld = ld(breadcrumb_ld([("Accueil", "/"), ("FAQ", "/faq")])) + ld({
     "@context": "https://schema.org",
     "@type": "FAQPage",
     "mainEntity": [
-        {"@type": "Question", "name": q.replace("&nbsp;", " ").replace("&nbsp", " "),
+        {"@type": "Question", "name": q.replace("&nbsp;", " "),
          "acceptedAnswer": {"@type": "Answer", "text": a}}
         for q, a in QA
     ],
 })
 
 page("faq.html",
-     title="Questions fréquentes sur le toilettage — Pawsitive Attitude, Écaussinnes",
-     desc="Animal anxieux, chats, chiots, tarifs, disponibilités : les réponses aux questions fréquentes sur le toilettage comportemental à Écaussinnes.",
+     title="Questions fréquentes sur le toilettage — La Pawsitive Attitude, Écaussinnes",
+     desc="Tarifs, animal anxieux, chats, lapins et cochons d'inde, chiots, déplacement à domicile : les réponses aux questions fréquentes sur le toilettage à Écaussinnes.",
      body=body, canonical="/faq", jsonld=jsonld, active="faq")

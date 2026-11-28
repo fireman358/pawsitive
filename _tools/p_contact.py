@@ -27,7 +27,7 @@ body = """
           </a>
           <div class="panel reveal" data-delay="2">
             <h3>%(pin)s Adresse</h3>
-            <p class="contact-big">Rue des Digues 3<br>7190 Écaussinnes</p>
+            <p class="contact-big">Rue des Digues 3<br>7190 Écaussinnes-d'Enghien</p>
             <p class="u-mb-0"><a class="link-arrow" href="https://www.google.com/maps/search/?api=1&amp;query=Rue+des+Digues+3,+7190+Ecaussinnes,+Belgique" target="_blank" rel="noopener">Itinéraire Google Maps %(arrow)s<span class="sr-only"> (nouvel onglet)</span></a></p>
           </div>
         </div>
@@ -70,12 +70,13 @@ body = """
               <li>Prévoyez le temps annoncé : un animal détendu ne se bouscule pas.</li>
               <li>Pour un chiot, apportez le carnet de santé si c'est la première fois.</li>
               <li>Paiement sur place, à la fin de la séance.</li>
+              <li>Déplacement à domicile possible&nbsp;: 5 € jusqu'à 15 km.</li>
             </ul>
             <p class="u-note"><em>Les disponibilités sont limitées, surtout en période de vacances. Réserver tôt reste la meilleure option.</em></p>
           </div>
           <div class="panel u-mt-panel">
             <h3>%(pin)s Venir</h3>
-            <p class="u-tight">Rue des Digues 3, 7190 Écaussinnes — Hainaut, à quelques minutes de Seneffe, Nivelles et Soignies.</p>
+            <p class="u-tight">Rue des Digues 3, 7190 Écaussinnes-d'Enghien — Hainaut, à quelques minutes de Seneffe, Nivelles et Soignies.</p>
             <p class="u-mb-0"><a class="link-arrow" href="https://www.google.com/maps/search/?api=1&amp;query=Rue+des+Digues+3,+7190+Ecaussinnes,+Belgique" target="_blank" rel="noopener">Ouvrir l'itinéraire %(arrow)s<span class="sr-only"> (nouvel onglet)</span></a></p>
           </div>
         </div>
@@ -98,12 +99,12 @@ body = """
 jsonld = ld(breadcrumb_ld([("Accueil", "/"), ("Contact", "/contact")])) + ld({
     "@context": "https://schema.org",
     "@type": "ContactPage",
-    "name": "Contact — Pawsitive Attitude by Amé",
+    "name": "Contact — La Pawsitive Attitude by Amé",
     "url": SITE + "/contact",
     "mainEntity": {"@id": SITE + "/#salon"},
 })
 
 page("contact.html",
-     title="Contact &amp; rendez-vous — Pawsitive Attitude by Amé, Écaussinnes",
-     desc="Prendre rendez-vous chez Pawsitive Attitude by Amé à Écaussinnes : 0499 38 21 68, patte.amelie@gmail.com, rue des Digues 3. Un animal à la fois, sur rendez-vous.",
+     title="Contact &amp; rendez-vous — La Pawsitive Attitude by Amé, Écaussinnes",
+     desc="Prendre rendez-vous chez La Pawsitive Attitude by Amé à Écaussinnes-d'Enghien : 0499 38 21 68, patte.amelie@gmail.com, rue des Digues 3. Un animal à la fois, sur rendez-vous.",
      body=body, canonical="/contact", jsonld=jsonld, active="contact")
