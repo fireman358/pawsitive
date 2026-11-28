@@ -22,3 +22,6 @@ desktop.ini
 .env.*
 .dev.vars
 .wrangler/
+
+# Lockfile de l'outil de capture (non utilisé par le site)
+pnpm-lock.yaml
