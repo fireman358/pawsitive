@@ -2,38 +2,41 @@
 
 ## Statut
 
-Deux **vraies photos** fournies par Amélie sont désormais en place (portrait avec certificat, stand). Les autres images sont des **illustrations** sous licence libre [Pexels](https://www.pexels.com/license/) : elles ne représentent aucun client du salon, et c'est écrit dans les mentions légales.
+Cinq **vraies photos** fournies par Amélie sont en place (atelier, portrait, sourire, stand, chien sur table). Les autres sont des **illustrations** sous licence libre [Pexels](https://www.pexels.com/license/) : elles ne représentent aucun client du salon, et c'est écrit dans les mentions légales.
 
-Priorité de remplacement : le salon, un toilettage en cours, un chat en séance, un avant/après.
+Règle : tout ce qui montre Amélie ou son travail utilise ses photos. Les illustrations ne servent plus qu'à couvrir ce qu'on n'a pas encore (un chat en séance, un lapin, un chiot).
 
 ## Photos réelles (fournies par Amélie)
 
-| Fichier (`public/img/`) | Dimensions | Emplacement | Provenance |
+| Fichier (`public/img/`) | Dimensions | Emplacement | Contenu |
 |---|---|---|---|
-| `amelie` | 1000 × 1250 | Section « La toiletteuse » (accueil) | Photo fournie — Amélie tenant son certificat Humanimal |
-| `stand` | 1200 × 900 | Galerie (accueil) | Photo fournie — stand, table et roll-up |
+| `atelier` | 1000 × 1250 | **Héros de l'accueil** | Amélie en train de toiletter un berger australien sur la table |
+| `amelie` | 1000 × 1250 | Section « La toiletteuse » | Noir et blanc : Amélie tenant un petit chien blanc contre elle |
+| `sourire` | 720 × 960 | Galerie (accueil) | Amélie souriante avec un chiot mouillé dans les bras |
+| `table` | 800 × 640 | Carte « Chiens » (accueil) | Le berger australien debout sur la table de toilettage |
+| `stand` | 1200 × 900 | Galerie (accueil) | Le stand : table, affiches, roll-up |
 
-Ces deux photos sont recadrées (4:5 et 4:3), converties en JPEG progressif et WebP. **Conserver les originaux** dans un dossier hors dépôt.
+Ces photos sont recadrées (4:5, 3:4 ou 5:4), converties en JPEG progressif et WebP. **Conserver les originaux** : ils sont dans `_src/` (hors publication).
 
-## Illustrations Pexels (à remplacer dès que possible)
+Les originaux disponibles : `_src/atelier.png` (1080 × 1920), `_src/calin.png` (1080 × 1920, noir et blanc), `_src/sourire.png` (1080 × 1080, avec bandes blanches — le contenu réel fait 607 × 1080), `_src/stand.png` (1536 × 2048), `_src/amelie.png` (portrait avec le certificat Humanimal, 1536 × 2048).
 
-| Fichier | Dimensions | Cadrage | Emplacement | Source |
-|---|---|---|---|---|
-| `hero-chien` | 1000 × 1250 | 4:5, visage centré haut | Héros de l'accueil | [32056701](https://www.pexels.com/photo/32056701/) |
-| `salon` | 1200 × 900 | 4:3 | Carte « Chiens », galerie | [19145886](https://www.pexels.com/photo/19145886/) |
-| `bain` | 1000 × 1250 | 4:5 | Galerie | [19145897](https://www.pexels.com/photo/19145897/) |
-| `chat` | 1000 × 1250 | 4:5 | Carte « Chats », prestations, galerie | [40596471](https://www.pexels.com/photo/40596471/) |
-| `chiot` | 1200 × 900 | 4:3 | Section « L'approche » (accueil + page approche), bandeau « Premiers pas » | [35418229](https://www.pexels.com/photo/35418229/) |
-| `apres` | 1100 × 1375 | 4:5 | Galerie (grand format) | [37054203](https://www.pexels.com/photo/37054203/) |
-| `bichon` | 1000 × 1000 | 1:1 | Carte « Petits compagnons », page prestations | [34471170](https://www.pexels.com/photo/34471170/) |
-| `mains-chat` | 1000 × 1250 | 4:5 | Réserve (non utilisée actuellement) | [35656872](https://www.pexels.com/photo/35656872/) |
-| `og-image` | 1200 × 630 | 1,91:1 | Partage social | Générée depuis `_tools/og.html` |
+## Illustrations Pexels (à remplacer)
+
+| Fichier | Dimensions | Emplacement | Source |
+|---|---|---|---|
+| `hero-chien` | 1000 × 1250 | Page prestations, bloc « Chiens » | [32056701](https://www.pexels.com/photo/32056701/) |
+| `bain` | 1000 × 1250 | Galerie (accueil) | [19145897](https://www.pexels.com/photo/19145897/) |
+| `chat` | 1000 × 1250 | Carte « Chats », page prestations, galerie | [40596471](https://www.pexels.com/photo/40596471/) |
+| `chiot` | 1200 × 900 | Section « L'approche », bandeau « Premiers pas » | [35418229](https://www.pexels.com/photo/35418229/) |
+| `apres` | 1100 × 1375 | Galerie (accueil) | [37054203](https://www.pexels.com/photo/37054203/) |
+| `bichon` | 1000 × 1000 | Carte « Petits compagnons », page prestations | [34471170](https://www.pexels.com/photo/34471170/) |
+| `og-image` | 1200 × 630 | Partage social | Générée depuis `_tools/og.html` |
 
 Chaque photo existe en **`.jpg`** (repli universel) et **`.webp`** (servi en priorité via `<picture>`). Les deux doivent rester alignés.
 
 ## Comment remplacer une photo
 
-1. Recadrer au **même ratio** que le tableau (le CSS utilise `object-fit: cover`).
+1. Recadrer au **même ratio** (le CSS utilise `object-fit: cover`).
 2. Exporter au **même nom**, en `.jpg` (qualité 84, progressif) et `.webp` (qualité 82).
 3. Si les dimensions changent, mettre à jour les attributs `width` / `height` dans le HTML (anti-CLS).
 4. Rien d'autre à toucher : ni le CSS, ni le JS.
@@ -41,24 +44,24 @@ Chaque photo existe en **`.jpg`** (repli universel) et **`.webp`** (servi en pri
 ```python
 from PIL import Image, ImageOps
 im = ImageOps.exif_transpose(Image.open("source.jpg")).convert("RGB")
-# recadrage centré sur le sujet, puis redimensionnement au format cible
-im.save("public/img/hero-chien.jpg", quality=84, optimize=True, progressive=True)
-im.save("public/img/hero-chien.webp", quality=82, method=6)
+# recadrage, puis redimensionnement au format cible
+im.save("public/img/atelier.jpg", quality=85, optimize=True, progressive=True)
+im.save("public/img/atelier.webp", quality=82, method=6)
 ```
 
 ## Photos encore à demander
 
 | Priorité | Sujet | Pourquoi |
 |---|---|---|
-| 1 | **Le salon** (table, baignoire, lumière naturelle) | Montre l'espace calme, argument central |
-| 2 | **Un toilettage en cours** (mains + animal) | Crédibilité du geste |
-| 3 | **Un chat** en séance | Une seule illustration de chat ne suffit pas |
+| 1 | **Le salon vide** (table, baignoire, lumière naturelle) | Montre l'espace calme, argument central |
+| 2 | **Un chat** en séance | Le site parle beaucoup des chats, sans photo réelle |
+| 3 | **Un lapin ou un cochon d'inde** | La page prestations en parle sans image dédiée |
 | 4 | **Un avant / après** | Très efficace en galerie |
-| 5 | **Un lapin ou un cochon d'inde** | La page prestations en parle sans image dédiée |
-| 6 | **Un chien de grand gabarit** | La grille tarifaire distingue trois gabarits |
+| 5 | **Un chien de grand gabarit** | La grille tarifaire distingue trois gabarits |
+| 6 | **Le portrait avec le certificat Humanimal** | Déjà utilisé une fois ; à remettre en avant sur la page approche |
 
-À chaque photo : accord écrit du propriétaire de l'animal pour la publication sur le site et les réseaux. Un message suffit (« J'accepte que la photo de [animal] soit utilisée sur le site pawsitive-attitude.be »).
+À chaque photo : accord écrit du propriétaire de l'animal pour la publication sur le site et les réseaux. Un message suffit.
 
 ## Image de partage (`og-image.jpg`)
 
-Générée depuis `_tools/og.html` (dans le dépôt de travail, hors publication) rendue en 1200 × 630 avec les vraies fontes. Pour la régénérer : ouvrir la page, capturer en 1200 × 630, enregistrer en JPEG qualité 88.
+Générée depuis `_tools/og.html` (dépôt de travail, hors publication) rendue en 1200 × 630 avec les vraies fontes. Pour la régénérer : ouvrir la page, capturer en 1200 × 630, enregistrer en JPEG qualité 88.

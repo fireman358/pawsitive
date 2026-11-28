@@ -19,8 +19,8 @@ CARD = """
         </a>"""
 
 CARDS = [
-    dict(slug="salon", w=1200, h=900, href="/toilettage#chiens", delay=0, tag="Toutes races",
-         alt="Toiletteuse au travail sur un petit chien dans un salon lumineux",
+    dict(slug="table", w=800, h=640, href="/toilettage#chiens", delay=0, tag="Toutes races",
+         alt="Berger australien debout sur la table de toilettage, tenu par la toiletteuse",
          title="Chiens",
          text="Bain, brushing, coupe et démêlage, adaptés à la taille et au poil de votre chien. Du petit chien au grand, avec des tarifs par gabarit.",
          items=["Bain + brushing", "Tonte, coupe ou trimming", "Brossage &amp; démêlage", "Griffes, oreilles, contours des yeux"]),
@@ -38,8 +38,8 @@ CARDS = [
 
 GALLERY = [
     ("stand", 1200, 900, "g-a", "Stand de présentation Pawsitive Attitude avec table, affiches et roll-up", "Le stand, hors du salon"),
-    ("salon", 1200, 900, "g-b", "Toiletteuse travaillant dans un salon de toilettage", "Au salon, côté table"),
-    ("bain", 1000, 1250, "g-c", "Chien dans une baignoire de toilettage", "Le bain, sans précipitation"),
+    ("bain", 1000, 1250, "g-b", "Chien dans une baignoire de toilettage", "Le bain, sans précipitation"),
+    ("sourire", 720, 960, "g-c", "Amélie Patte souriant avec un chiot mouillé dans les bras", "Après le bain, le sourire"),
     ("chat", 1000, 1250, "g-d", "Chat gris", "Les chats aussi ont droit au calme"),
     ("apres", 1100, 1375, "g-e", "Un cavalier king charles qui court dans l'herbe", "Après la séance"),
 ]
@@ -65,8 +65,8 @@ body = """
         <div class="hero-ring" aria-hidden="true"></div>
         <div class="hero-photo">
           <picture>
-            <source srcset="/img/hero-chien.webp" type="image/webp">
-            <img src="/img/hero-chien.jpg" alt="Petit chien aux longs poils, détendu, photographié en gros plan" width="1000" height="1250" fetchpriority="high" decoding="async">
+            <source srcset="/img/atelier.webp" type="image/webp">
+            <img src="/img/atelier.jpg" alt="Amélie Patte toilettant un berger australien sur la table de toilettage" width="1000" height="1250" fetchpriority="high" decoding="async">
           </picture>
         </div>
         <div class="hero-badge">
@@ -203,10 +203,9 @@ body = """
         <div class="about-photo">
           <picture>
             <source srcset="/img/amelie.webp" type="image/webp">
-            <img src="/img/amelie.jpg" alt="Amélie Patte tenant son certificat de compétences aux premiers secours canin et félin" width="1000" height="1250" loading="lazy" decoding="async">
+            <img src="/img/amelie.jpg" alt="Amélie Patte tenant un petit chien blanc contre elle, dans le salon" width="1000" height="1250" loading="lazy" decoding="async">
           </picture>
         </div>
-        <span class="about-seal" aria-hidden="true">%(paw)s</span>
         <figcaption>Amélie Patte, toiletteuse comportementale</figcaption>
       </figure>
       <div class="about-body reveal" data-delay="1">
@@ -331,7 +330,7 @@ index_ld = ld({
     "alternateName": ["Pawsitive Attitude", "La Pawsitive Attitude"],
     "description": "Toilettage bien-être et comportemental pour chiens, chats, lapins et cochons d'inde à Écaussinnes-d'Enghien : bain, brushing, coupe, démêlage et soins dans le calme, un animal à la fois.",
     "url": SITE + "/",
-    "image": [SITE + "/img/og-image.jpg", SITE + "/img/amelie.jpg"],
+    "image": [SITE + "/img/og-image.jpg", SITE + "/img/atelier.jpg", SITE + "/img/amelie.jpg"],
     "logo": SITE + "/brand/icon-512.png",
     "slogan": "Douceur, patience et confiance avant tout.",
     "priceRange": "35 € – 75 €",
