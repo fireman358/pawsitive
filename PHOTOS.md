@@ -2,7 +2,7 @@
 
 ## Statut
 
-Cinq **vraies photos** fournies par Amélie sont en place (atelier, portrait, sourire, stand, chien sur table). Les autres sont des **illustrations** sous licence libre [Pexels](https://www.pexels.com/license/) : elles ne représentent aucun client du salon, et c'est écrit dans les mentions légales.
+Six **vraies photos** fournies par Amélie sont en place (atelier, portrait, sourire, stand, chien sur table, certificat). Les autres sont des **illustrations** sous licence libre [Pexels](https://www.pexels.com/license/) : elles ne représentent aucun client du salon, et c'est écrit dans les mentions légales.
 
 Règle : tout ce qui montre Amélie ou son travail utilise ses photos. Les illustrations ne servent plus qu'à couvrir ce qu'on n'a pas encore (un chat en séance, un lapin, un chiot).
 
@@ -15,6 +15,7 @@ Règle : tout ce qui montre Amélie ou son travail utilise ses photos. Les illus
 | `sourire` | 720 × 960 | Galerie (accueil) | Amélie souriante avec un chiot mouillé dans les bras |
 | `table` | 800 × 640 | Carte « Chiens » (accueil) | Le berger australien debout sur la table de toilettage |
 | `stand` | 1200 × 900 | Galerie (accueil) | Le stand : table, affiches, roll-up |
+| `certificat` | 1000 × 1250 | Page « L'approche », section Formations | Amélie tenant son certificat Humanimal |
 
 Ces photos sont recadrées (4:5, 3:4 ou 5:4), converties en JPEG progressif et WebP. **Conserver les originaux** : ils sont dans `_src/` (hors publication).
 
@@ -58,7 +59,7 @@ im.save("public/img/atelier.webp", quality=82, method=6)
 | 3 | **Un lapin ou un cochon d'inde** | La page prestations en parle sans image dédiée |
 | 4 | **Un avant / après** | Très efficace en galerie |
 | 5 | **Un chien de grand gabarit** | La grille tarifaire distingue trois gabarits |
-| 6 | **Le portrait avec le certificat Humanimal** | Déjà utilisé une fois ; à remettre en avant sur la page approche |
+
 
 À chaque photo : accord écrit du propriétaire de l'animal pour la publication sur le site et les réseaux. Un message suffit.
 

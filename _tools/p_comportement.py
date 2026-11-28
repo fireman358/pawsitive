@@ -44,14 +44,33 @@ body = """
             « Le bien-être et le respect de l'animal passent avant la beauté, car la santé peut être affectée à long terme. Certains problèmes de santé ou comportementaux seront même impossibles à réparer. <em>Il vaut mieux prévenir que guérir.</em> »
             <cite>Amélie Patte — formation Feel Dog</cite>
           </blockquote>
-          <div class="panel u-mt-panel">
-            <h3>%(check)s Deux formations, une même ligne</h3>
-            <ul>
-              <li><strong>Toilettage comportemental</strong> — école Feel Dog.</li>
-              <li><strong>Premiers secours canin &amp; félin</strong> — certificat Humanimal, 14 heures de formation.</li>
-            </ul>
-          </div>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-cream" id="formations">
+    <div class="wrap about-grid">
+      <figure class="about-figure reveal">
+        <div class="about-photo">
+          <picture>
+            <source srcset="/img/certificat.webp" type="image/webp">
+            <img src="/img/certificat.jpg" alt="Amélie Patte tenant son certificat de compétences aux premiers secours canin et félin délivré par Humanimal" width="1000" height="1250" loading="lazy" decoding="async">
+          </picture>
+        </div>
+        <figcaption>Certificat Humanimal — premiers secours canin &amp; félin, 14 h</figcaption>
+      </figure>
+      <div class="about-body reveal" data-delay="1">
+        <p class="eyebrow">Formations &amp; certificats</p>
+        <h2>Ce qui se passe si ça tourne mal</h2>
+        <p class="lead">Un toilettage reste un soin. Savoir réagir vite fait partie du métier — et ça rassure autant que ça protège.</p>
+        <p>En juin 2026, j'ai passé le <strong>certificat de compétences aux premiers secours canin et félin</strong> de Humanimal : 14 heures de formation en présentiel. Ça ne remplace pas un vétérinaire, mais ça permet de reconnaître vite un malaise, une détresse respiratoire, une plaie ou une réaction allergique — et d'agir sans perdre de temps.</p>
+        <p>Le reste du temps, c'est l'observation qui travaille : un chien qui halète anormalement, une gencive qui change de couleur, un chat qui ne réagit plus. On arrête la séance, on vous appelle, on oriente si nécessaire.</p>
+        <ul class="credentials">
+          <li>%(check)s <span><strong>Toilettage comportemental</strong><br>Formation école Feel Dog</span></li>
+          <li>%(check)s <span><strong>Premiers secours canin &amp; félin</strong><br>Certificat Humanimal — 14 h de formation</span></li>
+          <li>%(check)s <span><strong>Renforcement positif</strong><br>Appliqué à chaque séance, sans exception</span></li>
+        </ul>
       </div>
     </div>
   </section>

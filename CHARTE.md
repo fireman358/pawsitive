@@ -9,7 +9,7 @@ Charte **appliquée** dans `public/css/style.css`. Elle est calée sur les suppo
 | Logo complet (patte bleu pâle, chat et chien au trait doré, bubbles) | `public/brand/logo-complet.png` | Impression, presse, supports papier |
 | Logo « texte » (La Pawsitive ATTITUDE + ciseaux) | `public/brand/logo-texte.png` | Réseaux sociaux, déclinaisons |
 | **Emblème** — chat et chien au trait, détourés en or | `public/brand/embleme.png` (+ `embleme-256.png`) | En-tête, pied de page, image de partage |
-| Patte pleine (icône) | `public/brand/icon-512.png`, favicons | Favicon, icône PWA |
+| Icône / favicon | `public/brand/favicon-16.png`, `favicon-32.png`, `icon-512.png`, `apple-touch-icon-180.png` | Le logo fourni, posé sur un carré blanc arrondi, bleu pâle légèrement assombri pour rester lisible en 16 px |
 
 **Règle** : le logo d'Amélie n'est jamais redessiné ni déformé. L'en-tête du site reproduit le lockup **en texte HTML** (« La » en petites capitales, « Pawsitive » en script, « ATTITUDE » en capitales gravées) pour rester net à toutes les tailles ; c'est la seule entorse, validée par la cliente, et elle respecte la hiérarchie de son logo.
 
