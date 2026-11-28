@@ -85,5 +85,5 @@ jsonld = ld(breadcrumb_ld([("Accueil", "/"), ("FAQ", "/faq")])) + ld({
 
 page("faq.html",
      title="Questions fréquentes sur le toilettage — Pawsitive Attitude, Écaussinnes",
-     desc="Animal anxieux, chats, chiots, tarifs, disponibilités, déroulé d'une séance : les réponses aux questions les plus fréquentes sur le toilettage comportemental à Écaussinnes.",
+     desc="Animal anxieux, chats, chiots, tarifs, disponibilités : les réponses aux questions fréquentes sur le toilettage comportemental à Écaussinnes.",
      body=body, canonical="/faq", jsonld=jsonld, active="faq")

@@ -187,5 +187,5 @@ jsonld = ld(breadcrumb_ld([("Accueil", "/"), ("L'approche comportementale", "/co
 
 page("comportement.html",
      title="Le toilettage comportemental — Pawsitive Attitude by Amé, Écaussinnes",
-     desc="Pourquoi et comment toiletter sans contraindre : lire les signaux de stress, fractionner les gestes, respecter le seuil de l'animal. L'approche de Pawsitive Attitude à Écaussinnes.",
+     desc="Toiletter sans contraindre : lire les signaux de stress, fractionner les gestes, respecter le seuil de l'animal. L'approche de Pawsitive Attitude, Écaussinnes.",
      body=body, canonical="/comportement", jsonld=jsonld, active="comportement")
