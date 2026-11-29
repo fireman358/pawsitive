@@ -3,24 +3,26 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Tarifs de toilettage — La Pawsitive Attitude by Amé, Écaussinnes</title>
+  <title>Tarifs de toilettage - La Pawsitive Attitude by Amé, Écaussinnes</title>
   <meta name="description" content="Tarifs de toilettage chien (petit, moyen, grand), chat, lapin et cochon d'inde : de 5 à 75 € selon la prestation et le gabarit. Sur rendez-vous à Écaussinnes.">
   <link rel="canonical" href="/tarifs">
+
   <meta name="theme-color" content="#15566A">
   <meta name="author" content="Amélie Patte">
 
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="La Pawsitive Attitude by Amé">
   <meta property="og:locale" content="fr_BE">
-  <meta property="og:title" content="Tarifs de toilettage — La Pawsitive Attitude by Amé, Écaussinnes">
+  <meta property="og:title" content="Tarifs de toilettage - La Pawsitive Attitude by Amé, Écaussinnes">
   <meta property="og:description" content="Tarifs de toilettage chien (petit, moyen, grand), chat, lapin et cochon d'inde : de 5 à 75 € selon la prestation et le gabarit. Sur rendez-vous à Écaussinnes.">
   <meta property="og:url" content="/tarifs">
+
   <meta property="og:image" content="/img/og-image.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="La Pawsitive Attitude by Amé — toilettage comportemental à Écaussinnes-d'Enghien">
+  <meta property="og:image:alt" content="La Pawsitive Attitude by Amé - toilettage comportemental à Écaussinnes-d'Enghien">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Tarifs de toilettage — La Pawsitive Attitude by Amé, Écaussinnes">
+  <meta name="twitter:title" content="Tarifs de toilettage - La Pawsitive Attitude by Amé, Écaussinnes">
   <meta name="twitter:description" content="Tarifs de toilettage chien (petit, moyen, grand), chat, lapin et cochon d'inde : de 5 à 75 € selon la prestation et le gabarit. Sur rendez-vous à Écaussinnes.">
   <meta name="twitter:image" content="/img/og-image.jpg">
 
@@ -32,7 +34,8 @@
   <link rel="preload" href="/fonts/italianno.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fonts/nunito.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/css/style.css?v=20261128b">
+  <link rel="preload" href="/fonts/caveat.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/css/style.css?v=20261129">
   <script>
     document.documentElement.classList.add('js');
     window.setTimeout(function () {
@@ -63,143 +66,421 @@
 {
   "@context": "https://schema.org",
   "@type": "OfferCatalog",
-  "name": "Tarifs de toilettage — La Pawsitive Attitude by Amé",
+  "name": "Tarifs de toilettage - La Pawsitive Attitude by Amé",
   "url": "https://pawsitive-attitude.be/tarifs",
   "itemListElement": [
     {
       "@type": "Offer",
       "itemOffered": {
         "@type": "Service",
-        "name": "Chien — Bain + brushing et/ou débourage"
+        "name": "Chien (moins de 10 kg) : Bain + brushing"
       },
       "priceCurrency": "EUR",
-      "price": "55"
+      "priceSpecification": {
+        "@type": "PriceSpecification",
+        "priceCurrency": "EUR",
+        "valueAddedTaxIncluded": true,
+        "minPrice": "35",
+        "maxPrice": "42"
+      }
     },
     {
       "@type": "Offer",
       "itemOffered": {
         "@type": "Service",
-        "name": "Chien — Bain + tonte / coupe + brushing"
+        "name": "Chien (moins de 10 kg) : Bain + tonte / coupe + brushing"
       },
       "priceCurrency": "EUR",
-      "price": "55"
+      "priceSpecification": {
+        "@type": "PriceSpecification",
+        "priceCurrency": "EUR",
+        "valueAddedTaxIncluded": true,
+        "minPrice": "40",
+        "maxPrice": "45"
+      }
     },
     {
       "@type": "Offer",
       "itemOffered": {
         "@type": "Service",
-        "name": "Chien — Brossage / démêlage sans bain"
+        "name": "Chien (moins de 10 kg) : Soins spécifiques"
       },
       "priceCurrency": "EUR",
-      "price": "55"
+      "priceSpecification": {
+        "@type": "PriceSpecification",
+        "priceCurrency": "EUR",
+        "valueAddedTaxIncluded": true,
+        "minPrice": "9",
+        "maxPrice": "15"
+      }
     },
     {
       "@type": "Offer",
       "itemOffered": {
         "@type": "Service",
-        "name": "Chien — Soins spécifiques"
+        "name": "Chien (moins de 10 kg) : Brossage / démêlage sans bain"
       },
       "priceCurrency": "EUR",
-      "price": "55"
+      "priceSpecification": {
+        "@type": "PriceSpecification",
+        "priceCurrency": "EUR",
+        "valueAddedTaxIncluded": true,
+        "price": "15",
+        "unitText": "par 15 minutes"
+      }
     },
     {
       "@type": "Offer",
       "itemOffered": {
         "@type": "Service",
-        "name": "Chien — Coupe des ongles sans toilettage"
+        "name": "Chien (moins de 10 kg) : Coupe des ongles sans toilettage"
       },
       "priceCurrency": "EUR",
-      "price": "55"
+      "priceSpecification": {
+        "@type": "PriceSpecification",
+        "priceCurrency": "EUR",
+        "valueAddedTaxIncluded": true,
+        "price": "7"
+      }
     },
     {
       "@type": "Offer",
       "itemOffered": {
         "@type": "Service",
-        "name": "Chat — Toilettage complet, sans démêlage"
+        "name": "Chien (10 à 20 kg) : Bain + brushing"
       },
       "priceCurrency": "EUR",
-      "price": "25"
+      "priceSpecification": {
+        "@type": "PriceSpecification",
+        "priceCurrency": "EUR",
+        "valueAddedTaxIncluded": true,
+        "minPrice": "45",
+        "maxPrice": "55"
+      }
     },
     {
       "@type": "Offer",
       "itemOffered": {
         "@type": "Service",
-        "name": "Chat — Toilettage complet, avec démêlage"
+        "name": "Chien (10 à 20 kg) : Bain + tonte / coupe + brushing"
       },
       "priceCurrency": "EUR",
-      "price": "25"
+      "priceSpecification": {
+        "@type": "PriceSpecification",
+        "priceCurrency": "EUR",
+        "valueAddedTaxIncluded": true,
+        "minPrice": "50",
+        "maxPrice": "60"
+      }
     },
     {
       "@type": "Offer",
       "itemOffered": {
         "@type": "Service",
-        "name": "Chat — Toilettage sans bain"
+        "name": "Chien (10 à 20 kg) : Trimming"
       },
       "priceCurrency": "EUR",
-      "price": "25"
+      "priceSpecification": {
+        "@type": "PriceSpecification",
+        "priceCurrency": "EUR",
+        "valueAddedTaxIncluded": true,
+        "minPrice": "55",
+        "maxPrice": "65"
+      }
     },
     {
       "@type": "Offer",
       "itemOffered": {
         "@type": "Service",
-        "name": "Chat — Spécial Sphynx — gommage + bain"
+        "name": "Chien (10 à 20 kg) : Soins spécifiques"
       },
       "priceCurrency": "EUR",
-      "price": "25"
+      "priceSpecification": {
+        "@type": "PriceSpecification",
+        "priceCurrency": "EUR",
+        "valueAddedTaxIncluded": true,
+        "minPrice": "10",
+        "maxPrice": "19"
+      }
     },
     {
       "@type": "Offer",
       "itemOffered": {
         "@type": "Service",
-        "name": "Chat — Coupe des ongles sans toilettage"
+        "name": "Chien (plus de 20 kg) : Bain + brushing et/ou débourage"
       },
       "priceCurrency": "EUR",
-      "price": "25"
+      "priceSpecification": {
+        "@type": "PriceSpecification",
+        "priceCurrency": "EUR",
+        "valueAddedTaxIncluded": true,
+        "price": "55",
+        "unitText": "par heure"
+      }
     },
     {
       "@type": "Offer",
       "itemOffered": {
         "@type": "Service",
-        "name": "Lapin / cochon d'inde — Brossage et démêlage"
+        "name": "Chien (plus de 20 kg) : Bain + tonte / coupe + brushing"
       },
       "priceCurrency": "EUR",
-      "price": "5"
+      "priceSpecification": {
+        "@type": "PriceSpecification",
+        "priceCurrency": "EUR",
+        "valueAddedTaxIncluded": true,
+        "price": "65",
+        "unitText": "par heure"
+      }
     },
     {
       "@type": "Offer",
       "itemOffered": {
         "@type": "Service",
-        "name": "Lapin / cochon d'inde — Coupe des ongles sans toilettage"
+        "name": "Chien (plus de 20 kg) : Brossage / démêlage sans bain"
       },
       "priceCurrency": "EUR",
-      "price": "5"
+      "priceSpecification": {
+        "@type": "PriceSpecification",
+        "priceCurrency": "EUR",
+        "valueAddedTaxIncluded": true,
+        "price": "45",
+        "unitText": "par heure"
+      }
     },
     {
       "@type": "Offer",
       "itemOffered": {
         "@type": "Service",
-        "name": "Lapin / cochon d'inde — Bain"
+        "name": "Chien (plus de 20 kg) : Soins spécifiques"
       },
       "priceCurrency": "EUR",
-      "price": "5"
+      "priceSpecification": {
+        "@type": "PriceSpecification",
+        "priceCurrency": "EUR",
+        "valueAddedTaxIncluded": true,
+        "minPrice": "19",
+        "maxPrice": "29"
+      }
     },
     {
       "@type": "Offer",
       "itemOffered": {
         "@type": "Service",
-        "name": "Lapin / cochon d'inde — Tonte"
+        "name": "Chien (plus de 20 kg) : Coupe des ongles sans toilettage"
       },
       "priceCurrency": "EUR",
-      "price": "5"
+      "priceSpecification": {
+        "@type": "PriceSpecification",
+        "priceCurrency": "EUR",
+        "valueAddedTaxIncluded": true,
+        "price": "9"
+      }
     },
     {
       "@type": "Offer",
       "itemOffered": {
         "@type": "Service",
-        "name": "Lapin / cochon d'inde — Tonte + démêlage + bain"
+        "name": "Chat : Toilettage complet, sans démêlage"
       },
       "priceCurrency": "EUR",
-      "price": "5"
+      "priceSpecification": {
+        "@type": "PriceSpecification",
+        "priceCurrency": "EUR",
+        "valueAddedTaxIncluded": true,
+        "minPrice": "45",
+        "maxPrice": "55"
+      }
+    },
+    {
+      "@type": "Offer",
+      "itemOffered": {
+        "@type": "Service",
+        "name": "Chat : Toilettage complet, avec démêlage"
+      },
+      "priceCurrency": "EUR",
+      "priceSpecification": {
+        "@type": "PriceSpecification",
+        "priceCurrency": "EUR",
+        "valueAddedTaxIncluded": true,
+        "minPrice": "55",
+        "maxPrice": "75"
+      }
+    },
+    {
+      "@type": "Offer",
+      "itemOffered": {
+        "@type": "Service",
+        "name": "Chat : Toilettage sans bain"
+      },
+      "priceCurrency": "EUR",
+      "priceSpecification": {
+        "@type": "PriceSpecification",
+        "priceCurrency": "EUR",
+        "valueAddedTaxIncluded": true,
+        "price": "25",
+        "unitText": "par 30 minutes"
+      }
+    },
+    {
+      "@type": "Offer",
+      "itemOffered": {
+        "@type": "Service",
+        "name": "Chat : Spécial Sphynx - gommage + bain"
+      },
+      "priceCurrency": "EUR",
+      "priceSpecification": {
+        "@type": "PriceSpecification",
+        "priceCurrency": "EUR",
+        "valueAddedTaxIncluded": true,
+        "price": "28"
+      }
+    },
+    {
+      "@type": "Offer",
+      "itemOffered": {
+        "@type": "Service",
+        "name": "Chat : Coupe des ongles sans toilettage"
+      },
+      "priceCurrency": "EUR",
+      "priceSpecification": {
+        "@type": "PriceSpecification",
+        "priceCurrency": "EUR",
+        "valueAddedTaxIncluded": true,
+        "price": "7"
+      }
+    },
+    {
+      "@type": "Offer",
+      "itemOffered": {
+        "@type": "Service",
+        "name": "Lapin / cochon d'inde : Brossage et démêlage"
+      },
+      "priceCurrency": "EUR",
+      "priceSpecification": {
+        "@type": "PriceSpecification",
+        "priceCurrency": "EUR",
+        "valueAddedTaxIncluded": true,
+        "minPrice": "10",
+        "maxPrice": "20"
+      }
+    },
+    {
+      "@type": "Offer",
+      "itemOffered": {
+        "@type": "Service",
+        "name": "Lapin / cochon d'inde : Coupe des ongles sans toilettage"
+      },
+      "priceCurrency": "EUR",
+      "priceSpecification": {
+        "@type": "PriceSpecification",
+        "priceCurrency": "EUR",
+        "valueAddedTaxIncluded": true,
+        "price": "5"
+      }
+    },
+    {
+      "@type": "Offer",
+      "itemOffered": {
+        "@type": "Service",
+        "name": "Lapin / cochon d'inde : Bain"
+      },
+      "priceCurrency": "EUR",
+      "priceSpecification": {
+        "@type": "PriceSpecification",
+        "priceCurrency": "EUR",
+        "valueAddedTaxIncluded": true,
+        "minPrice": "25",
+        "maxPrice": "30"
+      }
+    },
+    {
+      "@type": "Offer",
+      "itemOffered": {
+        "@type": "Service",
+        "name": "Lapin / cochon d'inde : Tonte"
+      },
+      "priceCurrency": "EUR",
+      "priceSpecification": {
+        "@type": "PriceSpecification",
+        "priceCurrency": "EUR",
+        "valueAddedTaxIncluded": true,
+        "minPrice": "30",
+        "maxPrice": "35"
+      }
+    },
+    {
+      "@type": "Offer",
+      "itemOffered": {
+        "@type": "Service",
+        "name": "Lapin / cochon d'inde : Tonte + démêlage + bain"
+      },
+      "priceCurrency": "EUR",
+      "priceSpecification": {
+        "@type": "PriceSpecification",
+        "priceCurrency": "EUR",
+        "valueAddedTaxIncluded": true,
+        "minPrice": "35",
+        "maxPrice": "45"
+      }
+    },
+    {
+      "@type": "Offer",
+      "itemOffered": {
+        "@type": "Service",
+        "name": "Option : Soins spécifiques - démêlant, antiparasitaire, protocoles"
+      },
+      "priceCurrency": "EUR",
+      "priceSpecification": {
+        "@type": "PriceSpecification",
+        "priceCurrency": "EUR",
+        "valueAddedTaxIncluded": true,
+        "minPrice": "10",
+        "maxPrice": "19"
+      }
+    },
+    {
+      "@type": "Offer",
+      "itemOffered": {
+        "@type": "Service",
+        "name": "Option : Brossage / démêlage sans bain"
+      },
+      "priceCurrency": "EUR",
+      "priceSpecification": {
+        "@type": "PriceSpecification",
+        "priceCurrency": "EUR",
+        "valueAddedTaxIncluded": true,
+        "price": "45",
+        "unitText": "par heure"
+      }
+    },
+    {
+      "@type": "Offer",
+      "itemOffered": {
+        "@type": "Service",
+        "name": "Option : Coupe des ongles sans toilettage"
+      },
+      "priceCurrency": "EUR",
+      "priceSpecification": {
+        "@type": "PriceSpecification",
+        "priceCurrency": "EUR",
+        "valueAddedTaxIncluded": true,
+        "price": "7"
+      }
+    },
+    {
+      "@type": "Offer",
+      "itemOffered": {
+        "@type": "Service",
+        "name": "Option : Prestation au-delà de 1 h 30"
+      },
+      "priceCurrency": "EUR",
+      "priceSpecification": {
+        "@type": "PriceSpecification",
+        "priceCurrency": "EUR",
+        "valueAddedTaxIncluded": true,
+        "price": "15"
+      }
     }
   ]
 }
@@ -220,7 +501,7 @@
           <span class="brand-baseline">Toilettage comportemental</span>
         </span>
       </span>
-      <span class="sr-only"> — retour à l'accueil</span>
+      <span class="sr-only"> - retour à l'accueil</span>
     </a>
     <nav class="nav" id="primary-nav" aria-label="Navigation principale">
       <ul>
@@ -246,7 +527,7 @@
 <ol class="breadcrumb"><li><a href="/">Accueil</a></li><li><span aria-current="page">Tarifs</span></li></ol>
       <p class="eyebrow">Tarifs</p>
       <h1>Des prix clairs, annoncés avant la séance</h1>
-      <p class="lead">Le tarif dépend du gabarit, du poil et de l'état de l'animal. Les fourchettes ci-dessous sont celles pratiquées au salon&nbsp;; le montant exact est confirmé avant de commencer.</p>
+      <p class="lead">Le tarif dépend du gabarit, du poil et de l'état de l'animal. Les fourchettes ci-dessous sont celles pratiquées au salon&nbsp;; le montant exact est confirmé avant de commencer. <strong>Tous les prix s'entendent TTC.</strong></p>
       <div class="btn-row">
         <a class="btn" href="/contact">Demander un tarif <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 12h15"/><path d="M13 6l6 6-6 6"/></svg></a>
         <a class="btn btn-ghost" href="tel:+32499382168">0499 38 21 68</a>
@@ -307,7 +588,7 @@
       <div class="callout reveal">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.4"/><path d="M12 11v5.6"/><path d="M12 7.6h.01"/></svg>
         <div>
-          <p><strong>Toute prestation au-delà de 1 h 30 : + 15 €.</strong> Cela concerne les gros poils, les sous-poils compacts et les animaux qui ont besoin de pauses — jamais une majoration « surprise » décidée à la sortie.</p>
+          <p><strong>Toute prestation au-delà de 1 h 30 : + 15 €.</strong> Cela concerne les gros poils, les sous-poils compacts et les animaux qui ont besoin de pauses - jamais une majoration « surprise » décidée à la sortie.</p>
         </div>
       </div>
     </div>
@@ -325,7 +606,7 @@
           <div class="panel">
         <table class="price-table">
           <tbody>
-            <tr><td>Soins spécifiques — démêlant, antiparasitaire, protocoles</td><td class="price">10 à 19 €</td></tr>
+            <tr><td>Soins spécifiques - démêlant, antiparasitaire, protocoles</td><td class="price">10 à 19 €</td></tr>
             <tr><td>Brossage / démêlage sans bain</td><td class="price">45 € / heure</td></tr>
             <tr><td>Coupe des ongles sans toilettage</td><td class="price">7 €</td></tr>
             <tr><td>Prestation au-delà de 1 h 30</td><td class="price">+ 15 €</td></tr>
@@ -342,7 +623,8 @@
           <div class="panel u-mt-panel">
             <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.4"/><path d="M12 7.4V12l3.1 1.9"/></svg> Bon à savoir</h3>
             <ul>
-              <li>Uniquement sur rendez-vous — pas de passage spontané.</li>
+              <li>Uniquement sur rendez-vous, pas de passage spontané.</li>
+              <li>Tous les tarifs sont TTC.</li>
               <li>Paiement sur place, à la fin de la séance.</li>
               <li>Le devis est confirmé par téléphone ou par message avant le rendez-vous.</li>
               <li>Pour un animal très emmêlé, le démêlage est estimé au temps passé, jamais au forfait caché.</li>
@@ -369,12 +651,12 @@
             <tr><td>Toilettage complet, sans démêlage</td><td class="price">45 à 55 €</td></tr>
             <tr><td>Toilettage complet, avec démêlage</td><td class="price">55 à 75 €</td></tr>
             <tr><td>Toilettage sans bain</td><td class="price">25 € / 30 min</td></tr>
-            <tr><td>Spécial Sphynx — gommage + bain</td><td class="price">28 €</td></tr>
+            <tr><td>Spécial Sphynx - gommage + bain</td><td class="price">28 €</td></tr>
             <tr><td>Coupe des ongles sans toilettage</td><td class="price">7 €</td></tr>
           </tbody>
         </table>
         </div>
-        <div class="price-card reveal" data-delay="1">
+        <div class="price-card reveal" data-delay="1" id="compagnons">
           <p class="cat-pill">Lapin &amp; cochon d'inde</p>
           <p class="cat-weight">Manipulation douce, pauses fréquentes</p>
         <table class="price-table">
@@ -397,7 +679,7 @@
         <div class="reveal">
           <p class="eyebrow">Forfaits &amp; entretien</p>
           <h2>Revenir régulièrement</h2>
-          <p class="lead">Un entretien tous les six à huit semaines coûte moins cher qu'un rattrapage sur un pelage laissé plusieurs mois — et c'est beaucoup moins de stress pour l'animal.</p>
+          <p class="lead">Un entretien tous les six à huit semaines coûte moins cher qu'un rattrapage sur un pelage laissé plusieurs mois - et c'est beaucoup moins de stress pour l'animal.</p>
         </div>
         <div class="reveal" data-delay="1">
           <div class="panel">
@@ -466,7 +748,7 @@
       </div>
     </div>
     <div class="footer-bottom">
-      <p class="footer-legal">© <span id="year">2026</span> La Pawsitive Attitude by Amé — Amélie Patte, personne physique — Rue des Digues 3, 7190 Écaussinnes-d'Enghien — TVA BE 0827.539.266<br>
+      <p class="footer-legal">© <span id="year">2026</span> La Pawsitive Attitude by Amé - Amélie Patte, personne physique - Rue des Digues 3, 7190 Écaussinnes-d'Enghien - TVA BE 0827.539.266<br>
         <a href="/mentions-legales">Mentions légales</a> · <a href="/sitemap.xml">Plan du site</a></p>
       <a class="credit" href="https://edukisto.win" target="_blank" rel="noopener">
         <svg class="credit-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path d="M32 3l5.2 18.2 10.8-5.2-5.2 10.8L61 32l-18.2 5.2 5.2 10.8-10.8-5.2L32 61l-5.2-18.2-10.8 5.2 5.2-10.8L3 32l18.2-5.2-5.2-10.8 10.8 5.2z" fill="currentColor"/><path d="M32 32c-1.6-2-3-3.1-4.8-3.1a4.7 4.7 0 1 0 0 9.4c1.8 0 3.2-1.1 4.8-3.1 1.6 2 3 3.1 4.8 3.1a4.7 4.7 0 1 0 0-9.4c-1.8 0-3.2 1.1-4.8 3.1z" fill="none" stroke="var(--teal-deep)" stroke-width="2.2"/></svg>
@@ -476,6 +758,6 @@
   </div>
 </footer>
 
-<script src="/js/main.js?v=20261128"></script>
+<script src="/js/main.js?v=20261129"></script>
 </body>
 </html>

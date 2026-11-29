@@ -18,6 +18,6 @@ body = """
 """ % {"paw": ico("paw", "paw-big"), "arrow": ico("arrow")}
 
 page("404.html",
-     title="Page introuvable — La Pawsitive Attitude by Amé",
+     title="Page introuvable - La Pawsitive Attitude by Amé",
      desc="La page demandée n'existe pas ou a été déplacée. Retour à l'accueil de La Pawsitive Attitude by Amé, toilettage comportemental à Écaussinnes.",
-     body=body, canonical="/404")
+     body=body, canonical=None)

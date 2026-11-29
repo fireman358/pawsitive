@@ -1,4 +1,4 @@
-# Pawsitive Attitude by Amé — toilettage comportemental
+# Pawsitive Attitude by Amé - toilettage comportemental
 
 Site vitrine statique de **Pawsitive Attitude by Amé** (Amélie Patte, personne physique, TVA **BE 0827.539.266**), déployé sur **Cloudflare Worker** (assets statiques servis depuis `public/`, pas Cloudflare Pages).
 
@@ -9,9 +9,9 @@ Site vitrine statique de **Pawsitive Attitude by Amé** (Amélie Patte, personne
 ## Stack
 
 - HTML / CSS / JS vanilla, aucun framework, aucun build.
-- Fontes **auto-hébergées** dans `public/fonts/` (Fraunces, Nunito Sans, Caveat — SIL Open Font License) : aucun appel à Google Fonts, donc aucun transfert d'IP vers un tiers.
+- Fontes **auto-hébergées** dans `public/fonts/` (Fraunces, Nunito Sans, Caveat - SIL Open Font License) : aucun appel à Google Fonts, donc aucun transfert d'IP vers un tiers.
 - Signe de marque : patte-coeur dessinée en SVG inline et déclinée en PNG dans `public/brand/` (favicons, icône PWA, image de partage).
-- Photographies d'illustration sous licence libre Pexels (voir `PHOTOS.md`), à remplacer par les photos réelles du salon.
+- Six photographies réelles fournies par Amélie (atelier, portrait, sourire, stand, table, certificat) + illustrations sous licence libre Pexels pour le reste, identifiées comme telles dans les mentions légales (voir `PHOTOS.md`).
 - `wrangler.jsonc` : Worker assets-only, `404-page`, **aucune route** en mode maquette.
 
 ## Structure
@@ -43,7 +43,7 @@ SEO.md                    état du SEO et passage en production
 MISE-EN-PRODUCTION.md     bascule maquette → domaine (DNS, e-mail, routes)
 ```
 
-**URLs publiques** : `/`, `/comportement`, `/toilettage`, `/tarifs`, `/faq`, `/contact`, `/mentions-legales` — sans extension. Les variantes `.html` sont redirigées en 301 par `_redirects`.
+**URLs publiques** : `/`, `/comportement`, `/toilettage`, `/tarifs`, `/faq`, `/contact`, `/mentions-legales` - sans extension. Les variantes `.html` sont redirigées en 301 par `_redirects`.
 
 ## Conventions de liens
 
@@ -72,12 +72,13 @@ Un simple serveur statique suffit pour la relecture : `python -m http.server 889
 
 ## Ce qui reste à faire côté cliente
 
-1. **Photos réelles** (salon, Amélie, animaux clients avec accord des propriétaires) — voir `PHOTOS.md`.
-2. **Adresse** : la BCE indique **rue des Digues 3**, le brief mentionnait « 6 » — voir `CONTENUS-A-CONFIRMER.md`.
-3. **Tarifs** : la page `/tarifs` explique la méthode de calcul mais n'affiche aucun montant.
-4. **Domaine** : `pawsitive-attitude.be` est un nom de travail, à confirmer.
-5. **Réseaux sociaux** : aucun lien Instagram/Facebook n'est affiché faute d'URL connue.
+1. **Photos réelles supplémentaires** (salon vide, chat en séance, avant/après, animaux clients avec accord écrit) - voir `PHOTOS.md`.
+2. **Domaine** : `pawsitive-attitude.be` est un nom de travail, à confirmer sur DNS Belgium.
+3. **Réseaux sociaux** : aucun lien Instagram/Facebook n'est affiché faute d'URL connue.
+4. **Horaires** : le site indique « uniquement sur RDV », sans plage horaire.
+
+Tranché et intégré : adresse **rue des Digues 3** (BCE + flyer), grille tarifaire complète du flyer, six vraies photos d'Amélie.
 
 ## Crédit
 
-Site conçu et développé par [Edukisto](https://edukisto.win) — crédit discret en pied de page, avec le sceau Edukisto en SVG inline.
+Site conçu et développé par [Edukisto](https://edukisto.win) - crédit discret en pied de page, avec le sceau Edukisto en SVG inline.

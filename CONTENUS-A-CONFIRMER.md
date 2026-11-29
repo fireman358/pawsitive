@@ -2,7 +2,7 @@
 
 Ce qui est **vérifié**, ce qui vient des supports fournis, et ce qui reste à trancher avec Amélie. Le site reste en `noindex` tant que les points ouverts ne sont pas réglés.
 
-## 1. Identité & BCE — vérifié le 28/11/2026
+## 1. Identité & BCE - vérifié le 28/11/2026
 
 Source : [BCE Public Search](https://kbopub.economie.fgov.be/kbopub/toonondernemingps.html?lang=fr&ondernemingsnummer=827539266) (SPF Économie) + flyer tarifaire fourni.
 
@@ -13,10 +13,10 @@ Source : [BCE Public Search](https://kbopub.economie.fgov.be/kbopub/toonondernem
 | Type d'entité | Personne physique | ✅ |
 | Début d'activité | 22/09/2022 | ✅ |
 | Assujettissement TVA | depuis le 01/11/2022 | ✅ |
-| Unité d'établissement | 2.337.039.509 — Amélie Patte | ✅ |
-| **Adresse** | **Rue des Digues 3 — 7190 Écaussinnes-d'Enghien** | ✅ **tranché** |
-| Activité | 96.99301 — toilettage d'animaux domestiques | ✅ |
-| Activité secondaire | 47.781 — commerce de détail de combustibles | ✅ (héritage, non utilisé) |
+| Unité d'établissement | 2.337.039.509 - Amélie Patte | ✅ |
+| **Adresse** | **Rue des Digues 3 - 7190 Écaussinnes-d'Enghien** | ✅ **tranché** |
+| Activité | 96.99301 - toilettage d'animaux domestiques | ✅ |
+| Activité secondaire | 47.990 - autres commerces de détail hors magasin (depuis 01/09/2023 ; la BCE ne reprend plus l'ancien 47.781) | ✅ (héritage, non utilisé) |
 
 ### Adresse : le dossier est clos
 
@@ -28,7 +28,7 @@ Source : [BCE Public Search](https://kbopub.economie.fgov.be/kbopub/toonondernem
 
 Les supports d'Amélie écrivent **« La Pawsitive Attitude by Amé »** (avec l'article). Le site a été aligné sur cette graphie partout : titre, JSON-LD, en-tête, pied de page, mentions légales. « Pawsitive Attitude » reste en `alternateName` pour les recherches sans article.
 
-### Téléphone & e-mail — confirmés
+### Téléphone & e-mail - confirmés
 
 - **0499 38 21 68** : présent sur le flyer (`0499/38.21.68`), le roll-up et le brief ✅.
 - **patte.amelie@gmail.com** ✅ (brief).
@@ -37,10 +37,10 @@ Les supports d'Amélie écrivent **« La Pawsitive Attitude by Amé »** (avec l
 ### Encore inconnu
 
 - **Horaires** : ❌ le site dit « uniquement sur RDV », sans plage horaire. À fournir si Amélie veut afficher des jours.
-- **Réseaux sociaux** : ❌ le flyer montre les logos Facebook et Instagram, mais **aucune URL** n'a été fournie. Rien n'est affiché sur le site — un lien mort serait pire que pas de lien. Dès qu'on a les deux handles, on ajoute les liens en pied de page et dans le `sameAs` du JSON-LD.
+- **Réseaux sociaux** : ❌ le flyer montre les logos Facebook et Instagram, mais **aucune URL** n'a été fournie. Rien n'est affiché sur le site - un lien mort serait pire que pas de lien. Dès qu'on a les deux handles, on ajoute les liens en pied de page et dans le `sameAs` du JSON-LD.
 - **Domaine** : `pawsitive-attitude.be` est un **nom de travail**. À vérifier auprès de DNS Belgium.
 
-## 2. Tarifs — intÉgrés depuis le flyer
+## 2. Tarifs - intÉgrés depuis le flyer
 
 Les prix du flyer ont été saisis **à l'identique** sur `/tarifs`, en trois cartes (petit / moyen / grand chien) plus options, chats et NAC.
 
@@ -54,18 +54,18 @@ Les prix du flyer ont été saisis **à l'identique** sur `/tarifs`, en trois ca
 | « 5 € jusqu'à 15 km » (domicile) | Flyer (bandeau) | ✅ intégrée |
 
 **À vérifier avec Amélie :**
-1. Les prix sont-ils **TTC** et toujours d'actualité ? (le site écrit « tarifs TTC » dans le JSON-LD, pas sur la page — à confirmer).
+1. ✅ **TTC résolu** : « Tous les prix s'entendent TTC » sur `/tarifs` + `valueAddedTaxIncluded: true` dans le JSON-LD. Reste à confirmer avec Amélie que les montants sont toujours d'actualité.
 2. Le mot **« débourage »** (grand chien) est repris tel quel du flyer. Est-ce bien le terme voulu (dépoilage / dématage) ?
 3. La mention manuscrite « Offert si prise de rendez-vous pour l'année » sur le flyer n'a pas été reprise : elle est ambiguë. À clarifier ou à supprimer.
 4. Faut-il afficher un **supplément week-end** ou des **conditions d'annulation** ?
-5. Le tarif « soins spécifiques 10 à 19 € » apparaît à la fois dans les options et dans les cartes : c'est bien le même prix, mais la fourchette varie selon le gabarit — le préciser si besoin.
+5. Le tarif « soins spécifiques 10 à 19 € » apparaît à la fois dans les options et dans les cartes : c'est bien le même prix, mais la fourchette varie selon le gabarit - le préciser si besoin.
 
 ## 3. Formations & crédibilité
 
 | Élément | Source | Statut |
 |---|---|---|
-| Toilettage comportemental — école **Feel Dog** | Texte fourni par Amélie (« j'ai commencé ma formation à l'école Feel Dog ») | ✅ mentionné |
-| **Certificat de compétences aux premiers secours canin & félin** — Humanimal, 14 h | Photo du certificat (daté du 28/06/2026) | ✅ mentionné (sans date) |
+| Toilettage comportemental - école **Feel Dog** | Texte fourni par Amélie (« j'ai commencé ma formation à l'école Feel Dog ») | ✅ mentionné |
+| **Certificat de compétences aux premiers secours canin & félin** - Humanimal, 14 h | Photo du certificat (daté du 28/06/2026) | ✅ mentionné, daté « juin 2026 » sur `/comportement` |
 | Année de début d'activité (2022) | BCE | ⚠️ non affiché : à ajouter si Amélie veut jouer la carte de l'expérience |
 
 **Ne pas inventer** : aucun diplôme d'État, aucun agrément, aucune assurance n'est mentionné faute de justificatif.

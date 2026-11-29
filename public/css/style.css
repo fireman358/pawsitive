@@ -1,7 +1,7 @@
 /* ==========================================================================
-   Pawsitive Attitude by Amé — toilettage comportemental
+   Pawsitive Attitude by Amé - toilettage comportemental
    Feuille de style unique · charte v1 (voir CHARTE.md)
-   Palette : pin #1E3A32 · crème #F7F2E8 · sable #EEE3D0 · terracotta #C2704E
+   Palette : bleu pétrole #15566A · bleu de nuit #0B3B4C · crème #FDF8F2 · or #AB8F11
    Aucun appel à un tiers : fontes auto-hébergées, illustrations en SVG inline.
    ========================================================================== */
 
@@ -952,7 +952,12 @@ strong { font-weight: 700; }
   opacity: 0;
   transition: opacity 0.35s var(--ease);
 }
-.gallery figure:hover figcaption { opacity: 1; }
+.gallery figure:hover figcaption,
+.gallery figure:focus-within figcaption { opacity: 1; }
+.gallery figure:focus-visible { outline: 2px solid var(--ocean); outline-offset: 2px; }
+@media (hover: none) {
+  .gallery figcaption { opacity: 1; }
+}
 .g-a { grid-column: span 3; aspect-ratio: 4 / 3; }
 .g-b { grid-column: span 3; aspect-ratio: 4 / 3; }
 .g-c { grid-column: span 2; aspect-ratio: 3 / 4; }

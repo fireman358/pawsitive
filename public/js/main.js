@@ -1,4 +1,4 @@
-/* Pawsitive Attitude by Amé — interactions minimales, sans dépendance. */
+/* Pawsitive Attitude by Amé - interactions minimales, sans dépendance. */
 (function () {
   "use strict";
 

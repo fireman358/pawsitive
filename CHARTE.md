@@ -1,6 +1,6 @@
-# Charte graphique — La Pawsitive Attitude by Amé
+# Charte graphique - La Pawsitive Attitude by Amé
 
-Charte **appliquée** dans `public/css/style.css`. Elle est calée sur les supports réels d'Amélie : le flyer tarifaire, le roll-up du stand, l'image de présentation Facebook et ses deux logos. Ces supports font foi — la première version du site (vert pin / terracotta) a été abandonnée dès qu'ils sont arrivés.
+Charte **appliquée** dans `public/css/style.css`. Elle est calée sur les supports réels d'Amélie : le flyer tarifaire, le roll-up du stand, l'image de présentation Facebook et ses deux logos. Ces supports font foi - la première version du site (vert pin / terracotta) a été abandonnée dès qu'ils sont arrivés.
 
 ## 1. Signes de marque
 
@@ -8,7 +8,7 @@ Charte **appliquée** dans `public/css/style.css`. Elle est calée sur les suppo
 |---|---|---|
 | Logo complet (patte bleu pâle, chat et chien au trait doré, bubbles) | `public/brand/logo-complet.png` | Impression, presse, supports papier |
 | Logo « texte » (La Pawsitive ATTITUDE + ciseaux) | `public/brand/logo-texte.png` | Réseaux sociaux, déclinaisons |
-| **Emblème** — chat et chien au trait, détourés en or | `public/brand/embleme.png` (+ `embleme-256.png`) | En-tête, pied de page, image de partage |
+| **Emblème** - chat et chien au trait, détourés en or | `public/brand/embleme-256.png` | En-tête, pied de page, image de partage |
 | Icône / favicon | `public/brand/favicon-16.png`, `favicon-32.png`, `icon-512.png`, `apple-touch-icon-180.png` | Le logo fourni, posé sur un carré blanc arrondi, bleu pâle légèrement assombri pour rester lisible en 16 px |
 
 **Règle** : le logo d'Amélie n'est jamais redessiné ni déformé. L'en-tête du site reproduit le lockup **en texte HTML** (« La » en petites capitales, « Pawsitive » en script, « ATTITUDE » en capitales gravées) pour rester net à toutes les tailles ; c'est la seule entorse, validée par la cliente, et elle respecte la hiérarchie de son logo.
@@ -37,25 +37,25 @@ Relevée sur les supports : `#15566A` (bleu des pilules du flyer), `#0E5A7B` (ca
 | Encre | `--ink` | `#10262F` | Corps de texte |
 | Encre douce | `--ink-soft` | `#4C6470` | Texte secondaire |
 
-### Contrastes — règles
+### Contrastes - règles
 
-- Crème `#FDF8F2` sur bleu pétrole `#15566A` : **7,9:1** → boutons et titres sur fond sombre.
-- Encre `#10262F` sur crème : **13,9:1**.
-- Or `#AB8F11` sur crème : **2,9:1** → **décor uniquement** (filets, icônes, points de liste). Jamais pour un paragraphe.
+- Crème `#FDF8F2` sur bleu pétrole `#15566A` : **7,7:1** → boutons et titres sur fond sombre.
+- Encre `#10262F` sur crème : **14,8:1**.
+- Or `#AB8F11` sur crème : **2,98:1** → **décor uniquement** (filets, icônes, points de liste). Jamais pour un paragraphe.
 - Or texte `#7A6410` sur crème : **5,4:1** → sur-titres, liens, prix, signatures.
 - Or d'affichage `#9E8310` : **3,4:1** → réservé aux très grands caractères (H1 en italique, 40 px et plus).
-- Or clair `#E3C878` sur bleu pétrole : **5,2:1** → libellés et accents sur fond sombre.
-- Bleu pâle `#E6EFF4` sur bleu pétrole : **10:1**.
+- Or clair `#E3C878` sur bleu pétrole : **5,0:1** → libellés et accents sur fond sombre.
+- Bleu pâle `#E6EFF4` sur bleu pétrole : **7,0:1**.
 - Le doré ne sert jamais de couleur de texte courant : c'est la règle qui distingue un site soigné d'un site « luxe » illisible.
 
 ## 3. Typographie
 
 | Rôle | Police | Réglages |
 |---|---|---|
-| Titres, prix, chiffres | **Fraunces** (variable 300–700) | 28–64 px, 400/500/600, interlettrage −0,015 em |
-| Corps & interface | **Nunito Sans** (variable 400–700) | 16,5 px, interligne 1,72 |
-| Wordmark, « by Amé », signatures | **Italianno** (400) | 20–82 px, en or |
-| Annotations manuscrites (« Ma priorité ? », « Douceur, patience et confiance avant tout ») | **Caveat** (400–700) | 20–36 px, en or texte |
+| Titres, prix, chiffres | **Fraunces** (variable 300-700) | 28-64 px, 400/500/600, interlettrage −0,015 em |
+| Corps & interface | **Nunito Sans** (variable 400-700) | 16,5 px, interligne 1,72 |
+| Wordmark, « by Amé », signatures | **Italianno** (400) | 20-82 px, en or |
+| Annotations manuscrites (« Ma priorité ? », « Douceur, patience et confiance avant tout ») | **Caveat** (400-700) | 20-36 px, en or texte |
 
 Quatre woff2 dans `public/fonts/`, sous-ensemble latin (accents français, `œ`, `€`, apostrophe typographique), `font-display: swap`. Aucun appel à Google Fonts.
 
@@ -69,7 +69,7 @@ Fraunces utilise des chiffres elzéviriens par défaut : `font-variant-numeric: 
 - Cartes ivoire, bordure 1 px bleu 12 %, rayon 26 px, élévation douce au survol.
 - Boutons **pilule** (999 px) : plein bleu pétrole pour l'action principale, contour pour la secondaire.
 - Puces de catégorie (tarifs) : pilules bleu pétrole, capitales espacées.
-- Signal d'apaisement : carte à liseré doré en haut, numéro `01–05` en Fraunces.
+- Signal d'apaisement : carte à liseré doré en haut, numéro `01-05` en Fraunces.
 - Grain de papier très léger sur les sections claires, jamais sur les photos.
 
 ## 5. À faire / à ne pas faire

@@ -1,4 +1,4 @@
-# robots.txt — maquette de présentation
+# robots.txt - maquette de présentation
 # Le site n'est pas encore indexable (voir MISE-EN-PRODUCTION.md).
 User-agent: *
 Disallow: /

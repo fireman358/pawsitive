@@ -8,11 +8,11 @@ QA = [
      "Les lapins et cochons d'inde vont de 5 à 45 €. Tout est détaillé sur la page Tarifs."),
     ("Mon chien est anxieux, peureux ou réactif : est-ce que c'est possible&nbsp;?",
      "Oui, et c'est souvent pour ces animaux qu'on travaille ainsi. La séance sera plus courte, fractionnée, avec des pauses et des récompenses. "
-     "Selon son état, on ne fera peut-être pas tout du premier coup — mais ce qui sera fait le sera sans le mettre en difficulté. "
+     "Selon son état, on ne fera peut-être pas tout du premier coup - mais ce qui sera fait le sera sans le mettre en difficulté. "
      "Prévenez-moi à la réservation : je prévois le temps nécessaire."),
     ("Combien de temps dure une séance&nbsp;?",
      "Cela dépend du gabarit, du pelage et du tempérament. Un premier rendez-vous est toujours plus long qu'un entretien, parce que "
-     "la découverte fait partie du travail. Au-delà de 1 h 30, un supplément de 15 € s'applique — annoncé avant, jamais après."),
+     "la découverte fait partie du travail. Au-delà de 1 h 30, un supplément de 15 € s'applique - annoncé avant, jamais après."),
     ("Vous déplacez-vous à domicile&nbsp;?",
      "Oui, possibilité de venir chercher votre animal à domicile pour un forfait de 5 € jusqu'à 15 km. C'est pratique pour les animaux "
      "qui stressent en voiture, ou pour les propriétaires moins mobiles."),
@@ -24,7 +24,7 @@ QA = [
      "signalez-le à la réservation : cela change le temps nécessaire et donc le devis."),
     ("Est-ce que vous endormez ou tranquillisez les animaux&nbsp;?",
      "Non. Aucune sédation n'est pratiquée : c'est un acte vétérinaire. Si un animal est trop en stress pour un soin serein, "
-     "on s'arrête et on en reparle — parfois avec l'appui d'un vétérinaire comportementaliste."),
+     "on s'arrête et on en reparle - parfois avec l'appui d'un vétérinaire comportementaliste."),
     ("Prenez-vous les chats, les lapins et les cochons d'inde&nbsp;?",
      "Oui. Pour les chats : toilettage complet avec ou sans démêlage, toilettage sans bain, spécial Sphynx, coupe des ongles. "
      "Pour les lapins et cochons d'inde : brossage, démêlage, bain, tonte et coupe des ongles, avec une manipulation très douce."),
@@ -62,7 +62,7 @@ body = """
 %(bc)s
       <p class="eyebrow">Questions fréquentes</p>
       <h1>Ce qu'on me demande le plus souvent</h1>
-      <p class="lead">Quatorze questions posées avant un premier rendez-vous — et des réponses franches, y compris quand elles ne sont pas commerciales.</p>
+      <p class="lead">Quatorze questions posées avant un premier rendez-vous - et des réponses franches, y compris quand elles ne sont pas commerciales.</p>
     </div>
   </section>
 
@@ -91,6 +91,6 @@ jsonld = ld(breadcrumb_ld([("Accueil", "/"), ("FAQ", "/faq")])) + ld({
 })
 
 page("faq.html",
-     title="Questions fréquentes sur le toilettage — La Pawsitive Attitude, Écaussinnes",
+     title="Questions fréquentes sur le toilettage - La Pawsitive Attitude, Écaussinnes",
      desc="Tarifs, animal anxieux, chats, lapins et cochons d'inde, chiots, déplacement à domicile : les réponses aux questions fréquentes sur le toilettage à Écaussinnes.",
      body=body, canonical="/faq", jsonld=jsonld, active="faq")

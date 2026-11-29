@@ -56,7 +56,7 @@ body = """
               <span class="step-num">03</span>
               <div>
                 <h3>On confirme</h3>
-                <p>Le rendez-vous est bloqué pour vous seul. Si un imprévu arrive, un message suffit — dans les deux sens.</p>
+                <p>Le rendez-vous est bloqué pour vous seul. Si un imprévu arrive, un message suffit - dans les deux sens.</p>
               </div>
             </li>
           </ol>
@@ -65,7 +65,7 @@ body = """
           <div class="panel panel-accent">
             <h3>%(clock)s En pratique</h3>
             <ul>
-              <li><strong>Uniquement sur rendez-vous</strong> — sans passage spontané.</li>
+              <li><strong>Uniquement sur rendez-vous</strong> - sans passage spontané.</li>
               <li>Un animal à la fois, pas de salle d'attente partagée.</li>
               <li>Prévoyez le temps annoncé : un animal détendu ne se bouscule pas.</li>
               <li>Pour un chiot, apportez le carnet de santé si c'est la première fois.</li>
@@ -76,7 +76,7 @@ body = """
           </div>
           <div class="panel u-mt-panel">
             <h3>%(pin)s Venir</h3>
-            <p class="u-tight">Rue des Digues 3, 7190 Écaussinnes-d'Enghien — Hainaut, à quelques minutes de Seneffe, Nivelles et Soignies.</p>
+            <p class="u-tight">Rue des Digues 3, 7190 Écaussinnes-d'Enghien - Hainaut, à quelques minutes de Seneffe, Nivelles et Soignies.</p>
             <p class="u-mb-0"><a class="link-arrow" href="https://www.google.com/maps/search/?api=1&amp;query=Rue+des+Digues+3,+7190+Ecaussinnes,+Belgique" target="_blank" rel="noopener">Ouvrir l'itinéraire %(arrow)s<span class="sr-only"> (nouvel onglet)</span></a></p>
           </div>
         </div>
@@ -99,12 +99,12 @@ body = """
 jsonld = ld(breadcrumb_ld([("Accueil", "/"), ("Contact", "/contact")])) + ld({
     "@context": "https://schema.org",
     "@type": "ContactPage",
-    "name": "Contact — La Pawsitive Attitude by Amé",
+    "name": "Contact - La Pawsitive Attitude by Amé",
     "url": SITE + "/contact",
     "mainEntity": {"@id": SITE + "/#salon"},
 })
 
 page("contact.html",
-     title="Contact &amp; rendez-vous — La Pawsitive Attitude by Amé, Écaussinnes",
+     title="Contact &amp; rendez-vous - La Pawsitive Attitude by Amé, Écaussinnes",
      desc="Prendre rendez-vous chez La Pawsitive Attitude by Amé à Écaussinnes-d'Enghien : 0499 38 21 68, patte.amelie@gmail.com, rue des Digues 3. Un animal à la fois, sur rendez-vous.",
      body=body, canonical="/contact", jsonld=jsonld, active="contact")

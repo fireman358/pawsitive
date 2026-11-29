@@ -1,4 +1,4 @@
-# Photos — inventaire, provenance, remplacement
+# Photos - inventaire, provenance, remplacement
 
 ## Statut
 
@@ -19,7 +19,7 @@ Règle : tout ce qui montre Amélie ou son travail utilise ses photos. Les illus
 
 Ces photos sont recadrées (4:5, 3:4 ou 5:4), converties en JPEG progressif et WebP. **Conserver les originaux** : ils sont dans `_src/` (hors publication).
 
-Les originaux disponibles : `_src/atelier.png` (1080 × 1920), `_src/calin.png` (1080 × 1920, noir et blanc), `_src/sourire.png` (1080 × 1080, avec bandes blanches — le contenu réel fait 607 × 1080), `_src/stand.png` (1536 × 2048), `_src/amelie.png` (portrait avec le certificat Humanimal, 1536 × 2048).
+Les originaux disponibles : `_src/atelier.png` (1080 × 1920), `_src/calin.png` (1080 × 1920, noir et blanc), `_src/sourire.png` (1080 × 1080, avec bandes blanches - le contenu réel fait 607 × 1080), `_src/stand.png` (1536 × 2048), `_src/amelie.png` (portrait avec le certificat Humanimal, 1536 × 2048).
 
 ## Illustrations Pexels (à remplacer)
 
@@ -30,7 +30,7 @@ Les originaux disponibles : `_src/atelier.png` (1080 × 1920), `_src/calin.png` 
 | `chat` | 1000 × 1250 | Carte « Chats », page prestations, galerie | [40596471](https://www.pexels.com/photo/40596471/) |
 | `chiot` | 1200 × 900 | Section « L'approche », bandeau « Premiers pas » | [35418229](https://www.pexels.com/photo/35418229/) |
 | `apres` | 1100 × 1375 | Galerie (accueil) | [37054203](https://www.pexels.com/photo/37054203/) |
-| `bichon` | 1000 × 1000 | Carte « Petits compagnons », page prestations | [34471170](https://www.pexels.com/photo/34471170/) |
+| `nac` | 1000 × 1000 | Carte « Petits compagnons » (accueil + page prestations) | [4383756](https://www.pexels.com/photo/a-guinea-pig-on-a-hand-4383756/) - cochon d'inde tenu dans une main (source : `_src/pexels-nac-4383756.jpg`) |
 | `og-image` | 1200 × 630 | Partage social | Générée depuis `_tools/og.html` |
 
 Chaque photo existe en **`.jpg`** (repli universel) et **`.webp`** (servi en priorité via `<picture>`). Les deux doivent rester alignés.

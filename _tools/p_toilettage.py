@@ -37,10 +37,10 @@ SERVICES = [
                 "Spécial Sphynx : gommage puis bain",
                 "Contours des yeux et des oreilles si nécessaire",
                 "Aucune contention forcée : si ça bloque, on arrête"]),
-    dict(anchor="compagnons", anchor_link="#compagnons", eyebrow="Prestation 03", title="Petits compagnons", slug="bichon", w=1000, h=1000,
+    dict(anchor="compagnons", anchor_link="#compagnons", eyebrow="Prestation 03", title="Petits compagnons", slug="nac", w=1000, h=1000,
          ratio="ratio-1-1",
          lead="Lapins et cochons d'inde aussi : leur pelage s'emmêle, leurs griffes poussent, et ils n'aiment pas être retournés. On fait court et doux.",
-         alt="Petit chien blanc au pelage duveteux, fraîchement toiletté",
+         alt="Cochon d'inde brun et beige tenu délicatement dans une main",
          items=["Brossage et démêlage",
                 "Bain, en plusieurs temps si besoin",
                 "Tonte du ventre et des zones souillées",
@@ -67,7 +67,7 @@ body = """
 %(services)s
 
       <div class="panel reveal" id="chiots">
-        <h3>%(paw)s Premiers pas — le premier rendez-vous d'un chiot</h3>
+        <h3>%(paw)s Premiers pas - le premier rendez-vous d'un chiot</h3>
         <p>La première visite n'a pas besoin d'être parfaite. Elle doit juste être assez agréable pour que la deuxième soit plus facile. On prend le temps qu'il faut, sans objectif de résultat.</p>
         <div class="grid-2 u-cols">
           <ul class="card-list">
@@ -103,7 +103,7 @@ body = """
           <ol class="steps">
             <li class="step">
               <span class="step-num">01</span>
-              <div><h3>Un brossage court, souvent</h3><p>Cinq minutes deux fois par semaine valent mieux qu'une heure une fois par mois — surtout pour les poils longs et les sous-poils.</p></div>
+              <div><h3>Un brossage court, souvent</h3><p>Cinq minutes deux fois par semaine valent mieux qu'une heure une fois par mois - surtout pour les poils longs et les sous-poils.</p></div>
             </li>
             <li class="step">
               <span class="step-num">02</span>
@@ -146,6 +146,6 @@ jsonld = ld(breadcrumb_ld([("Accueil", "/"), ("Prestations", "/toilettage")])) +
 })
 
 page("toilettage.html",
-     title="Prestations de toilettage chien, chat et NAC — La Pawsitive Attitude, Écaussinnes",
+     title="Prestations de toilettage chien, chat et NAC - La Pawsitive Attitude, Écaussinnes",
      desc="Bain, brushing, tonte, démêlage, hygiène, premiers pas du chiot et toilettage des lapins et cochons d'inde à Écaussinnes-d'Enghien. Sur rendez-vous.",
      body=body, canonical="/toilettage", jsonld=jsonld, active="toilettage")

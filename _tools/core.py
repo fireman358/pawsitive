@@ -92,7 +92,7 @@ def header(active):
           <span class="brand-baseline">Toilettage comportemental</span>
         </span>
       </span>
-      <span class="sr-only"> — retour à l'accueil</span>
+      <span class="sr-only"> - retour à l'accueil</span>
     </a>
     <nav class="nav" id="primary-nav" aria-label="Navigation principale">
       <ul>
@@ -141,7 +141,7 @@ def footer():
       </div>
     </div>
     <div class="footer-bottom">
-      <p class="footer-legal">© <span id="year">2026</span> La Pawsitive Attitude by Amé — Amélie Patte, personne physique — Rue des Digues 3, 7190 Écaussinnes-d'Enghien — TVA BE 0827.539.266<br>
+      <p class="footer-legal">© <span id="year">2026</span> La Pawsitive Attitude by Amé - Amélie Patte, personne physique - Rue des Digues 3, 7190 Écaussinnes-d'Enghien - TVA BE 0827.539.266<br>
         <a href="/mentions-legales">Mentions légales</a> · <a href="/sitemap.xml">Plan du site</a></p>
       <a class="credit" href="https://edukisto.win" target="_blank" rel="noopener">
         %(edu)s
@@ -154,6 +154,8 @@ def footer():
 
 
 def head(title, desc, *, canonical="/", og_image="/img/og-image.jpg", jsonld="", extra=""):
+    canon = '  <link rel="canonical" href="%s">\n' % canonical if canonical else ""
+    ogurl = '  <meta property="og:url" content="%s">\n' % canonical if canonical else ""
     return """<!DOCTYPE html>
 <html lang="fr">
 <head>
@@ -161,7 +163,7 @@ def head(title, desc, *, canonical="/", og_image="/img/og-image.jpg", jsonld="",
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>%(title)s</title>
   <meta name="description" content="%(desc)s">
-  <link rel="canonical" href="%(canonical)s">
+%(canon)s
   <meta name="theme-color" content="#15566A">
   <meta name="author" content="Amélie Patte">
 
@@ -170,11 +172,11 @@ def head(title, desc, *, canonical="/", og_image="/img/og-image.jpg", jsonld="",
   <meta property="og:locale" content="fr_BE">
   <meta property="og:title" content="%(title)s">
   <meta property="og:description" content="%(desc)s">
-  <meta property="og:url" content="%(canonical)s">
+%(ogurl)s
   <meta property="og:image" content="%(og_image)s">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="La Pawsitive Attitude by Amé — toilettage comportemental à Écaussinnes-d'Enghien">
+  <meta property="og:image:alt" content="La Pawsitive Attitude by Amé - toilettage comportemental à Écaussinnes-d'Enghien">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="%(title)s">
   <meta name="twitter:description" content="%(desc)s">
@@ -188,7 +190,8 @@ def head(title, desc, *, canonical="/", og_image="/img/og-image.jpg", jsonld="",
   <link rel="preload" href="/fonts/italianno.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fonts/nunito.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/css/style.css?v=20261128b">
+  <link rel="preload" href="/fonts/caveat.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/css/style.css?v=20261129">
   <script>
     document.documentElement.classList.add('js');
     window.setTimeout(function () {
@@ -196,7 +199,7 @@ def head(title, desc, *, canonical="/", og_image="/img/og-image.jpg", jsonld="",
     }, 2600);
   </script>
 %(jsonld)s%(extra)s</head>
-""" % {"title": title, "desc": desc, "canonical": canonical,
+""" % {"title": title, "desc": desc, "canon": canon, "ogurl": ogurl,
        "og_image": og_image, "jsonld": jsonld, "extra": extra}
 
 
@@ -208,7 +211,7 @@ def page(path, *, title, desc, body, canonical="/", jsonld="", extra="", active=
             + body
             + "\n\n</main>\n\n"
             + footer()
-            + '\n<script src="/js/main.js?v=20261128"></script>\n</body>\n</html>\n')
+            + '\n<script src="/js/main.js?v=20261129"></script>\n</body>\n</html>\n')
     out = os.path.join(PUB, path)
     with open(out, "w", encoding="utf-8", newline="\n") as f:
         f.write(html)

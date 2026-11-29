@@ -1,4 +1,4 @@
-// Capture d'écran de contrôle (QA visuelle) — playwright-core + chromium local.
+// Capture d'écran de contrôle (QA visuelle) - playwright-core + chromium local.
 // Usage : node shot.mjs <url> <sortie.png> [largeur] [hauteur] [full|view]
 import { chromium } from "playwright-core";
 import fs from "node:fs";

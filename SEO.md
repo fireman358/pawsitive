@@ -1,4 +1,4 @@
-# SEO — état des lieux et passage en production
+# SEO - état des lieux et passage en production
 
 ## Principe
 
@@ -10,13 +10,13 @@ Le site est une **maquette** : il est en `noindex` volontaire. Tout le travail S
 
 | URL | `<title>` | Description | H1 |
 |---|---|---|---|
-| `/` | Pawsitive Attitude by Amé — toilettage comportemental à Écaussinnes | 162 car. | Le toilettage, du côté de l'animal. |
-| `/comportement` | Le toilettage comportemental — Pawsitive Attitude by Amé, Écaussinnes | oui | Le toilettage comportemental, concrètement |
-| `/toilettage` | Prestations de toilettage chien et chat — Pawsitive Attitude, Écaussinnes | oui | Du bain à la coupe, sans forcer |
-| `/tarifs` | Tarifs de toilettage — Pawsitive Attitude by Amé, Écaussinnes | oui | Un tarif annoncé avant la séance |
-| `/faq` | Questions fréquentes sur le toilettage — Pawsitive Attitude, Écaussinnes | oui | Ce qu'on me demande le plus souvent |
-| `/contact` | Contact & rendez-vous — Pawsitive Attitude by Amé, Écaussinnes | oui | Prendre rendez-vous |
-| `/mentions-legales` | Mentions légales — Pawsitive Attitude by Amé | oui | Mentions légales |
+| `/` | La Pawsitive Attitude by Amé - toilettage comportemental à Écaussinnes | 162 car. | Le toilettage, du côté de l'animal. |
+| `/comportement` | Le toilettage comportemental - Pawsitive Attitude by Amé, Écaussinnes | oui | Le toilettage comportemental, concrètement |
+| `/toilettage` | Prestations de toilettage chien et chat - Pawsitive Attitude, Écaussinnes | oui | Du bain à la coupe, sans forcer |
+| `/tarifs` | Tarifs de toilettage - Pawsitive Attitude by Amé, Écaussinnes | oui | Un tarif annoncé avant la séance |
+| `/faq` | Questions fréquentes sur le toilettage - Pawsitive Attitude, Écaussinnes | oui | Ce qu'on me demande le plus souvent |
+| `/contact` | Contact & rendez-vous - Pawsitive Attitude by Amé, Écaussinnes | oui | Prendre rendez-vous |
+| `/mentions-legales` | Mentions légales - Pawsitive Attitude by Amé | oui | Mentions légales |
 
 - **Un seul H1 par page**, hiérarchie H2/H3 respectée.
 - Fil d'Ariane visible + `BreadcrumbList` sur toutes les pages intérieures.
@@ -48,7 +48,7 @@ Le site est une **maquette** : il est en `noindex` volontaire. Tout le travail S
 
 - Fontes auto-hébergées + `preload`, aucun tiers (pas de Google Fonts, pas d'analytics).
 - Images en `<picture>` WebP + JPEG, `width`/`height` renseignés, `loading="lazy"` sous la ligne de flottaison, `fetchpriority="high"` sur la photo du héros.
-- CSS et JS uniques, minifiables, versionnés par `?v=20261128`.
+- CSS et JS uniques, minifiables, versionnés par `?v=20261129` (même version pour les deux).
 - `sitemap.xml` (7 URLs) et `robots.txt`.
 - HTML sémantique, `aria-label` sur les navigations, `skip-link`, focus visible.
 
@@ -58,7 +58,7 @@ Le site est une **maquette** : il est en `noindex` volontaire. Tout le travail S
 2. **Retirer le `noindex`** : `_headers` (`X-Robots-Tag`) et `robots.txt` (`Disallow: /`).
 3. **Passer les canonical et OG en absolu** (`https://…`) et adapter `sitemap.xml`.
 4. **Mettre à jour les données BCE** si l'adresse change (voir `CONTENUS-A-CONFIRMER.md`).
-5. **Fiche Google Business Profile** : c'est le premier levier pour un commerce local. Nom, catégorie « Toiletteur pour animaux », adresse, horaires, photos réelles, lien vers le site. À créer par Amélie (ou avec elle) — le site ne peut pas le faire à sa place.
+5. **Fiche Google Business Profile** : c'est le premier levier pour un commerce local. Nom, catégorie « Toiletteur pour animaux », adresse, horaires, photos réelles, lien vers le site. À créer par Amélie (ou avec elle) - le site ne peut pas le faire à sa place.
 6. **Search Console** : valider le domaine, soumettre `sitemap.xml`.
 
 ## Mots-clés visés (naturellement, sans sur-optimisation)

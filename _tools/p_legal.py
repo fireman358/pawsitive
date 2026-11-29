@@ -21,13 +21,13 @@ body = """
           <li><strong>Amélie Patte</strong>, personne physique exerçant sous le nom commercial «&nbsp;La Pawsitive Attitude by Amé&nbsp;».</li>
           <li>Siège d'exploitation&nbsp;: rue des Digues 3, 7190 Écaussinnes-d'Enghien, Belgique.</li>
           <li>Numéro d'entreprise (TVA)&nbsp;: <strong>BE 0827.539.266</strong>.</li>
-          <li>Téléphone&nbsp;: <a href="tel:+32499382168">0499 38 21 68</a> — e-mail&nbsp;: <a href="mailto:patte.amelie@gmail.com">patte.amelie@gmail.com</a>.</li>
-          <li>Activité&nbsp;: toilettage comportemental pour chiens et chats (code NACE 96.99301 — toilettage d'animaux domestiques).</li>
+          <li>Téléphone&nbsp;: <a href="tel:+32499382168">0499 38 21 68</a> - e-mail&nbsp;: <a href="mailto:patte.amelie@gmail.com">patte.amelie@gmail.com</a>.</li>
+          <li>Activité&nbsp;: toilettage comportemental pour chiens et chats (code NACE 96.99301 - toilettage d'animaux domestiques).</li>
         </ul>
         <p>Le numéro d'entreprise et l'adresse d'exploitation peuvent être vérifiés dans la Banque-Carrefour des Entreprises&nbsp;: <a href="https://kbopub.economie.fgov.be/kbopub/toonondernemingps.html?lang=fr&amp;ondernemingsnummer=827539266" target="_blank" rel="noopener">consultation BCE<span class="sr-only"> (nouvel onglet)</span></a>.</p>
 
         <h2>Hébergement</h2>
-        <p>Le site est hébergé par <strong>Cloudflare, Inc.</strong>, 101 Townsend Street, San Francisco, CA 94107, États-Unis — <a href="https://www.cloudflare.com" target="_blank" rel="noopener">cloudflare.com<span class="sr-only"> (nouvel onglet)</span></a>. Le site est un ensemble de fichiers statiques servis par le réseau de Cloudflare.</p>
+        <p>Le site est hébergé par <strong>Cloudflare, Inc.</strong>, 101 Townsend Street, San Francisco, CA 94107, États-Unis - <a href="https://www.cloudflare.com" target="_blank" rel="noopener">cloudflare.com<span class="sr-only"> (nouvel onglet)</span></a>. Le site est un ensemble de fichiers statiques servis par le réseau de Cloudflare.</p>
 
         <h2>Propriété intellectuelle</h2>
         <p>Les textes, la charte graphique, les illustrations et les photographies présentes sur ce site sont protégés. Toute reproduction ou réutilisation, même partielle, sans autorisation écrite est interdite.</p>
@@ -50,7 +50,7 @@ body = """
         <p>Les photographies d'illustration ne représentent pas nécessairement des animaux clients du salon.</p>
 
         <h2>Litiges &amp; médiation</h2>
-        <p>En cas de désaccord, une solution amiable sera toujours recherchée en priorité. À défaut, le consommateur peut s'adresser au <strong>Service de Médiation pour le Consommateur</strong>&nbsp;: <a href="https://www.mediationconsommateur.be" target="_blank" rel="noopener">mediationconsommateur.be<span class="sr-only"> (nouvel onglet)</span></a> — North Gate II, Boulevard du Roi Albert II 8, 1000 Bruxelles.</p>
+        <p>En cas de désaccord, une solution amiable sera toujours recherchée en priorité. À défaut, le consommateur peut s'adresser au <strong>Service de Médiation pour le Consommateur</strong>&nbsp;: <a href="https://www.mediationconsommateur.be" target="_blank" rel="noopener">mediationconsommateur.be<span class="sr-only"> (nouvel onglet)</span></a> - North Gate II, Boulevard du Roi Albert II 8, 1000 Bruxelles.</p>
         <p>Le droit belge est applicable. Les tribunaux de l'arrondissement de Charleroi sont compétents à défaut d'accord.</p>
 
         <h2>Crédits</h2>
@@ -69,6 +69,6 @@ body = """
 jsonld = ld(breadcrumb_ld([("Accueil", "/"), ("Mentions légales", "/mentions-legales")]))
 
 page("mentions-legales.html",
-     title="Mentions légales — La Pawsitive Attitude by Amé",
+     title="Mentions légales - La Pawsitive Attitude by Amé",
      desc="Éditeur, hébergement, propriété intellectuelle, données personnelles, cookies, médiation et crédits du site La Pawsitive Attitude by Amé.",
      body=body, canonical="/mentions-legales", jsonld=jsonld)

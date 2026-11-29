@@ -3,7 +3,7 @@ from core import *
 
 SIGNALS = [
     ("Se lécher le nez", "Un signe d'apaisement très courant : l'animal cherche à désamorcer une situation."),
-    ("Bâiller", "Souvent pris pour de la fatigue — c'est aussi une façon de relâcher la tension."),
+    ("Bâiller", "Souvent pris pour de la fatigue - c'est aussi une façon de relâcher la tension."),
     ("Détourner la tête", "Il coupe le contact visuel pour prendre de la distance. On respecte ce retrait."),
     ("Reculer, baisser la tête", "Le corps se tasse, la queue descend : la peur monte d'un cran."),
     ("Se figer", "Immobilité totale, regard fixe. C'est le signal le plus sérieux : on s'arrête."),
@@ -24,7 +24,7 @@ body = """
 %(bc)s
       <p class="eyebrow">L'approche</p>
       <h1>Le toilettage comportemental, concrètement</h1>
-      <p class="lead">Ce n'est ni du dressage, ni de la patience forcée. C'est une méthode qui met l'animal en capacité d'accepter le soin — parce qu'il n'a plus de raison de le craindre.</p>
+      <p class="lead">Ce n'est ni du dressage, ni de la patience forcée. C'est une méthode qui met l'animal en capacité d'accepter le soin - parce qu'il n'a plus de raison de le craindre.</p>
     </div>
   </section>
 
@@ -42,7 +42,7 @@ body = """
         <div class="reveal" data-delay="1">
           <blockquote class="approach-quote u-mt-0">
             « Le bien-être et le respect de l'animal passent avant la beauté, car la santé peut être affectée à long terme. Certains problèmes de santé ou comportementaux seront même impossibles à réparer. <em>Il vaut mieux prévenir que guérir.</em> »
-            <cite>Amélie Patte — formation Feel Dog</cite>
+            <cite>Amélie Patte - formation Feel Dog</cite>
           </blockquote>
         </div>
       </div>
@@ -58,17 +58,17 @@ body = """
             <img src="/img/certificat.jpg" alt="Amélie Patte tenant son certificat de compétences aux premiers secours canin et félin délivré par Humanimal" width="1000" height="1250" loading="lazy" decoding="async">
           </picture>
         </div>
-        <figcaption>Certificat Humanimal — premiers secours canin &amp; félin, 14 h</figcaption>
+        <figcaption>Certificat Humanimal - premiers secours canin &amp; félin, 14 h</figcaption>
       </figure>
       <div class="about-body reveal" data-delay="1">
         <p class="eyebrow">Formations &amp; certificats</p>
         <h2>Ce qui se passe si ça tourne mal</h2>
-        <p class="lead">Un toilettage reste un soin. Savoir réagir vite fait partie du métier — et ça rassure autant que ça protège.</p>
-        <p>En juin 2026, j'ai passé le <strong>certificat de compétences aux premiers secours canin et félin</strong> de Humanimal : 14 heures de formation en présentiel. Ça ne remplace pas un vétérinaire, mais ça permet de reconnaître vite un malaise, une détresse respiratoire, une plaie ou une réaction allergique — et d'agir sans perdre de temps.</p>
+        <p class="lead">Un toilettage reste un soin. Savoir réagir vite fait partie du métier - et ça rassure autant que ça protège.</p>
+        <p>En juin 2026, j'ai passé le <strong>certificat de compétences aux premiers secours canin et félin</strong> de Humanimal : 14 heures de formation en présentiel. Ça ne remplace pas un vétérinaire, mais ça permet de reconnaître vite un malaise, une détresse respiratoire, une plaie ou une réaction allergique - et d'agir sans perdre de temps.</p>
         <p>Le reste du temps, c'est l'observation qui travaille : un chien qui halète anormalement, une gencive qui change de couleur, un chat qui ne réagit plus. On arrête la séance, on vous appelle, on oriente si nécessaire.</p>
         <ul class="credentials">
           <li>%(check)s <span><strong>Toilettage comportemental</strong><br>Formation école Feel Dog</span></li>
-          <li>%(check)s <span><strong>Premiers secours canin &amp; félin</strong><br>Certificat Humanimal — 14 h de formation</span></li>
+          <li>%(check)s <span><strong>Premiers secours canin &amp; félin</strong><br>Certificat Humanimal - 14 h de formation</span></li>
           <li>%(check)s <span><strong>Renforcement positif</strong><br>Appliqué à chaque séance, sans exception</span></li>
         </ul>
       </div>
@@ -105,12 +105,12 @@ body = """
       <div class="sec-head reveal">
         <p class="eyebrow">Les signaux d'apaisement</p>
         <h2>Ce que dit un animal sur une table de toilettage</h2>
-        <p class="lead">Un animal stressé essaie de se calmer avant de se défendre. Ces cinq signaux sont ceux qu'on observe le plus souvent — et ce qu'on en fait.</p>
+        <p class="lead">Un animal stressé essaie de se calmer avant de se défendre. Ces cinq signaux sont ceux qu'on observe le plus souvent - et ce qu'on en fait.</p>
       </div>
       <div class="signals">
 %(signals)s
       </div>
-      <p class="signals-note reveal">%(heart)s <span>Il a besoin de douceur et de patience — pas d'un animal « qui exagère ».</span></p>
+      <p class="signals-note reveal">%(heart)s <span>Il a besoin de douceur et de patience - pas d'un animal « qui exagère ».</span></p>
     </div>
   </section>
 
@@ -191,7 +191,7 @@ body = """
         </div>
         <div class="panel reveal" data-delay="3">
           <h3>%(paw)s Chats et petits compagnons</h3>
-          <p>Un chat n'obéit pas : il consent. Tout le travail consiste à obtenir ce consentement, sans le coincer ni le surprendre — et c'est encore plus vrai pour un lapin.</p>
+          <p>Un chat n'obéit pas : il consent. Tout le travail consiste à obtenir ce consentement, sans le coincer ni le surprendre - et c'est encore plus vrai pour un lapin.</p>
         </div>
       </div>
     </div>
@@ -205,7 +205,7 @@ body = """
       </div>
       <div class="prose u-center reveal">
         <p>Un toilettage comportemental n'est pas une promesse de résultat immédiat. Si un animal arrive dans un état de stress qui ne redescend pas, la séance s'arrête : le forcer produirait exactement ce qu'on cherche à éviter.</p>
-        <p>Dans certains cas, un travail préalable avec un vétérinaire comportementaliste ou un éducateur est nécessaire — je vous le dis plutôt que de vous faire payer une séance qui n'aurait pas de sens.</p>
+        <p>Dans certains cas, un travail préalable avec un vétérinaire comportementaliste ou un éducateur est nécessaire - je vous le dis plutôt que de vous faire payer une séance qui n'aurait pas de sens.</p>
       </div>
       <div class="callout reveal">
         %(info)s
@@ -239,6 +239,6 @@ jsonld = ld(breadcrumb_ld([("Accueil", "/"), ("L'approche comportementale", "/co
 })
 
 page("comportement.html",
-     title="Le toilettage comportemental — La Pawsitive Attitude by Amé, Écaussinnes",
+     title="Le toilettage comportemental - La Pawsitive Attitude by Amé, Écaussinnes",
      desc="Renforcement positif, lecture des signaux d'apaisement, gestes proposés et récompensés : la méthode de La Pawsitive Attitude, à Écaussinnes-d'Enghien.",
      body=body, canonical="/comportement", jsonld=jsonld, active="comportement")

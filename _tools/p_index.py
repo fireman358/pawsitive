@@ -29,8 +29,8 @@ CARDS = [
          title="Chats",
          text="Un chat ne se laisse pas faire ? C'est souvent une question de méthode, rarement de caractère.",
          items=["Toilettage complet", "Avec ou sans démêlage", "Spécial Sphynx", "Coupe des ongles"]),
-    dict(slug="bichon", w=1000, h=1000, href="/toilettage#compagnons", delay=2, tag="NAC",
-         alt="Bichon frisé blanc en gros plan",
+    dict(slug="nac", w=1000, h=1000, href="/toilettage#compagnons", delay=2, tag="NAC",
+         alt="Cochon d'inde brun et beige tenu délicatement dans une main",
          title="Petits compagnons",
          text="Lapins et cochons d'inde aussi : brossage, démêlage, bain, tonte et coupe des ongles, avec les mêmes précautions.",
          items=["Brossage &amp; démêlage", "Bain", "Tonte", "Coupe des ongles"]),
@@ -44,13 +44,19 @@ GALLERY = [
     ("apres", 1100, 1375, "g-e", "Un cavalier king charles qui court dans l'herbe", "Après la séance"),
 ]
 
+def card_html(c):
+    c = dict(c)
+    c["items"] = "".join('<li>%s<span>%s</span></li>' % (ico("check"), i) for i in c["items"])
+    return CARD.format(arrow=ico("arrow"), **c)
+
+
 body = """
   <section class="hero">
     <div class="wrap hero-inner">
       <div class="hero-copy">
         <p class="hero-baseline">%(paw)s Toilettage bien-être · Écaussinnes-d'Enghien</p>
         <h1>Le toilettage, <em>du côté de l'animal.</em></h1>
-        <p class="hero-lead">Respect, écoute, bien-être : ici, tout se fait dans le calme et à son rythme. Un seul animal à la fois, pour prendre le temps qu'il faut — et pour que la séance reste un bon souvenir.</p>
+        <p class="hero-lead">Respect, écoute, bien-être : ici, tout se fait dans le calme et à son rythme. Un seul animal à la fois, pour prendre le temps qu'il faut - et pour que la séance reste un bon souvenir.</p>
         <div class="btn-row">
           <a class="btn" href="/contact">Prendre rendez-vous %(arrow)s</a>
           <a class="btn btn-ghost" href="/comportement">Comprendre l'approche</a>
@@ -96,7 +102,7 @@ body = """
         <article class="pillar reveal" data-delay="2">
           %(sparkle)s
           <h3>Bien-être</h3>
-          <p>Le bien-être passe avant la beauté — parce que la santé du pelage et de la peau en dépend.</p>
+          <p>Le bien-être passe avant la beauté - parce que la santé du pelage et de la peau en dépend.</p>
         </article>
         <article class="pillar reveal" data-delay="3">
           %(heart)s
@@ -145,7 +151,7 @@ body = """
               <span class="step-num">03</span>
               <div>
                 <h3>On ancre</h3>
-                <p>Séance après séance, le salon devient un endroit connu. Le rendez-vous suivant est plus simple — pour lui comme pour vous.</p>
+                <p>Séance après séance, le salon devient un endroit connu. Le rendez-vous suivant est plus simple - pour lui comme pour vous.</p>
               </div>
             </li>
           </ol>
@@ -212,12 +218,12 @@ body = """
         <p class="eyebrow">La toiletteuse</p>
         <h2>Amélie Patte</h2>
         <p class="hand hand-quote">« Nos amis à quatre pattes, une vraie histoire d'amour depuis toujours. »</p>
-        <p>J'ai choisi le toilettage comportemental parce que j'ai vu trop d'animaux ressortir d'une séance la queue basse — et trop de propriétaires s'excuser d'avoir un chien « difficile ».</p>
+        <p>J'ai choisi le toilettage comportemental parce que j'ai vu trop d'animaux ressortir d'une séance la queue basse - et trop de propriétaires s'excuser d'avoir un chien « difficile ».</p>
         <p>Formée à l'école <strong>Feel Dog</strong>, je travaille en renforcement positif : le bien-être et le respect de l'animal passent avant la beauté, parce que la santé peut être affectée à long terme. Et parce que chaque animal est unique, je limite volontairement le nombre de rendez-vous : pour avoir le temps, à chaque fois.</p>
         <p class="signature">Amélie</p>
         <ul class="credentials">
           <li>%(check)s <span><strong>Toilettage comportemental</strong><br>Formation école Feel Dog</span></li>
-          <li>%(check)s <span><strong>Premiers secours canin &amp; félin</strong><br>Certificat Humanimal — 14 h</span></li>
+          <li>%(check)s <span><strong>Premiers secours canin &amp; félin</strong><br>Certificat Humanimal - 14 h</span></li>
           <li>%(check)s <span><strong>Chiens, chats &amp; NAC</strong><br>Écaussinnes-d'Enghien</span></li>
         </ul>
       </div>
@@ -251,11 +257,11 @@ body = """
         <div class="faq-list reveal" data-delay="1">
           <details class="faq-item">
             <summary>Mon chien est anxieux, est-ce que c'est possible&nbsp;?</summary>
-            <div class="faq-answer"><p>C'est même souvent pour eux qu'on travaille ainsi. On adapte la séance : durée plus courte, gestes fractionnés, pauses. Et si l'animal est trop en stress ce jour-là, on ne fait pas tout — on revient.</p></div>
+            <div class="faq-answer"><p>C'est même souvent pour eux qu'on travaille ainsi. On adapte la séance : durée plus courte, gestes fractionnés, pauses. Et si l'animal est trop en stress ce jour-là, on ne fait pas tout - on revient.</p></div>
           </details>
           <details class="faq-item">
             <summary>Combien coûte un toilettage&nbsp;?</summary>
-            <div class="faq-answer"><p>Pour un chien : de 35 à 45 € (bain + brushing) selon le gabarit, et de 40 à 65 € avec tonte ou coupe. Les chats vont de 25 à 75 €. Tout est sur la page <a href="/tarifs">Tarifs</a>, avec les options et les suppléments.</p></div>
+            <div class="faq-answer"><p>Pour un chien : de 35 à 42 € en bain + brushing (petit chien), 45 à 55 € (chien moyen), 55 € / heure (grand chien) ; avec tonte ou coupe : de 40 à 45 €, 50 à 60 € ou 65 € / heure. Les chats vont de 25 à 75 €. Tout est sur la page <a href="/tarifs">Tarifs</a>, avec les options et les suppléments.</p></div>
           </details>
           <details class="faq-item">
             <summary>Prenez-vous les lapins et les cochons d'inde&nbsp;?</summary>
@@ -277,7 +283,7 @@ body = """
         <div class="contact-card reveal">
           <p class="label">%(phone)s Téléphone</p>
           <a class="big" href="tel:+32499382168">0499 38 21 68</a>
-          <small>Appel ou SMS — je réponds entre deux séances.</small>
+          <small>Appel ou SMS - je réponds entre deux séances.</small>
         </div>
         <div class="contact-card reveal" data-delay="1">
           <p class="label">%(mail)s E-mail</p>
@@ -313,9 +319,9 @@ body = """
     "mail": ico("mail"),
     "info": ico("info"),
     "mail_link": "mailto:patte.amelie@gmail.com?subject=Demande%20de%20rendez-vous",
-    "cards": "".join(CARD.format(arrow=ico("arrow"), **c) for c in CARDS),
+    "cards": "".join(card_html(c) for c in CARDS),
     "gallery": "".join(
-        '<figure class="%s reveal"><picture><source srcset="/img/%s.webp" type="image/webp">'
+        '<figure class="%s reveal" tabindex="0"><picture><source srcset="/img/%s.webp" type="image/webp">'
         '<img src="/img/%s.jpg" alt="%s" width="%d" height="%d" loading="lazy" decoding="async"></picture>'
         '<figcaption>%s</figcaption></figure>' % (cls, slug, slug, alt, w, h, cap)
         for slug, w, h, cls, alt, cap in GALLERY
@@ -333,7 +339,7 @@ index_ld = ld({
     "image": [SITE + "/img/og-image.jpg", SITE + "/img/atelier.jpg", SITE + "/img/amelie.jpg"],
     "logo": SITE + "/brand/icon-512.png",
     "slogan": "Douceur, patience et confiance avant tout.",
-    "priceRange": "35 € – 75 €",
+    "priceRange": "à partir de 35 € TTC",
     "currenciesAccepted": "EUR",
     "founder": {"@type": "Person", "name": "Amélie Patte"},
     "telephone": "+32499382168",
@@ -352,11 +358,11 @@ index_ld = ld({
     "vatID": "BE0827539266",
     "makesOffer": [
         {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Toilettage chien"},
-         "priceCurrency": "EUR", "price": "35", "priceSpecification": {"@type": "PriceSpecification", "minPrice": "35", "maxPrice": "65", "priceCurrency": "EUR"}},
+         "priceCurrency": "EUR", "priceSpecification": {"@type": "PriceSpecification", "minPrice": "35", "priceCurrency": "EUR", "valueAddedTaxIncluded": True}},
         {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Toilettage chat"},
-         "priceCurrency": "EUR", "priceSpecification": {"@type": "PriceSpecification", "minPrice": "25", "maxPrice": "75", "priceCurrency": "EUR"}},
+         "priceCurrency": "EUR", "priceSpecification": {"@type": "PriceSpecification", "minPrice": "25", "maxPrice": "75", "priceCurrency": "EUR", "valueAddedTaxIncluded": True}},
         {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Toilettage lapin et cochon d'inde"},
-         "priceCurrency": "EUR", "priceSpecification": {"@type": "PriceSpecification", "minPrice": "5", "maxPrice": "45", "priceCurrency": "EUR"}},
+         "priceCurrency": "EUR", "priceSpecification": {"@type": "PriceSpecification", "minPrice": "5", "maxPrice": "45", "priceCurrency": "EUR", "valueAddedTaxIncluded": True}},
     ],
 }) + ld({
     "@context": "https://schema.org",
@@ -368,6 +374,6 @@ index_ld = ld({
 })
 
 page("index.html",
-     title="La Pawsitive Attitude by Amé — toilettage comportemental à Écaussinnes",
-     desc="Toilettage bien-être et comportemental pour chiens, chats, lapins et cochons d'inde à Écaussinnes-d'Enghien. Un animal à la fois, sur rendez-vous — 0499 38 21 68.",
+     title="La Pawsitive Attitude by Amé - toilettage comportemental à Écaussinnes",
+     desc="Toilettage bien-être et comportemental pour chiens, chats, lapins et cochons d'inde à Écaussinnes-d'Enghien. Un animal à la fois, sur rendez-vous - 0499 38 21 68.",
      body=body, canonical="/", jsonld=index_ld, active=None)

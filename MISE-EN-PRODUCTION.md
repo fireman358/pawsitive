@@ -6,7 +6,7 @@ Bascule de la maquette (`*.workers.dev`, `noindex`) vers le domaine définitif. 
 
 - [ ] Contenu validé : adresse (3 ou 6), téléphone, prestations, tarifs (voir `CONTENUS-A-CONFIRMER.md`).
 - [ ] Photos réelles fournies et intégrées (voir `PHOTOS.md`).
-- [ ] Domaine choisi et **disponible** — `pawsitive-attitude.be` est un nom de travail.
+- [ ] Domaine choisi et **disponible** - `pawsitive-attitude.be` est un nom de travail.
 - [ ] Compte Cloudflare : le Worker doit être dans le **même compte** que la zone DNS.
 - [ ] Le domaine est enregistré au nom d'Amélie (pas de ton compte) : elle doit garder la main sur son bien.
 
@@ -14,9 +14,9 @@ Bascule de la maquette (`*.workers.dev`, `noindex`) vers le domaine définitif. 
 
 Vérifier sur [DNS Belgium](https://www.dnsbelgium.be/fr/whois) :
 
-- `pawsitive-attitude.be` — le plus lisible, avec tiret.
-- `pawsitiveattitude.be` — sans tiret, plus facile à dire au téléphone.
-- `pawsitive.be` — plus court, mais probablement pris.
+- `pawsitive-attitude.be` - le plus lisible, avec tiret.
+- `pawsitiveattitude.be` - sans tiret, plus facile à dire au téléphone.
+- `pawsitive.be` - plus court, mais probablement pris.
 - `.com` en complément si le `.be` part ailleurs.
 
 Un seul domaine principal. Les variantes sont redirigées en 301 (voir § 6).
