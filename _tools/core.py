@@ -69,7 +69,6 @@ NAV = [
     ("toilettage", "/toilettage", "Prestations"),
     ("tarifs", "/tarifs", "Tarifs"),
     ("faq", "/faq", "FAQ"),
-    ("contact", "/contact", "Contact"),
 ]
 
 
@@ -79,6 +78,7 @@ def header(active):
         % (href, ' aria-current="page"' if key == active else "", label)
         for key, href, label in NAV
     )
+    cta_cur = ' aria-current="page"' if active == "contact" else ""
     return """<a class="skip-link" href="#main">Aller au contenu</a>
 
 <header class="site-header">
@@ -96,7 +96,7 @@ def header(active):
     </a>
     <nav class="nav" id="primary-nav" aria-label="Navigation principale">
       <ul>
-%(links)s        <li><a class="cta" href="/contact">Prendre rendez-vous</a></li>
+%(links)s        <li><a class="cta" href="/contact"%(cta)s>Prendre rendez-vous</a></li>
       </ul>
     </nav>
     <button class="burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="primary-nav">
@@ -104,7 +104,7 @@ def header(active):
     </button>
   </div>
 </header>
-""" % {"links": links}
+""" % {"links": links, "cta": cta_cur}
 
 
 def footer():

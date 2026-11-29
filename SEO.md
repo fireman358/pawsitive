@@ -38,7 +38,7 @@ Le site est une **maquette** : il est en `noindex` volontaire. Tout le travail S
 
 ### Maillage interne
 
-- En-tête : 5 liens + CTA rendez-vous sur toutes les pages.
+- En-tête : 4 liens (L'approche, Prestations, Tarifs, FAQ) + un seul CTA « Prendre rendez-vous » vers `/contact` sur toutes les pages (avec `aria-current="page"` sur `/contact`) - pas de double lien vers la même page.
 - Pied de page : 4 liens « salon », 4 liens « venir », mentions légales.
 - Accueil → une carte par prestation vers `/toilettage#chiens|#chats|#chiots`, un lien vers `/tarifs`, un vers `/comportement`, un vers `/faq`.
 - Chaque page intérieure se termine par un bloc CTA vers `/contact`.
